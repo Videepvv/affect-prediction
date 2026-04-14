@@ -45,3 +45,7 @@ display_multimodal_results.py
 
 # Keep only essential result files - exclude individual training logs
 # but keep the final CSVs
+
+# Data directories (large files)
+data/
+rawdata/
