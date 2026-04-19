@@ -266,7 +266,7 @@ def evaluate_logo_binary(X: np.ndarray, y: np.ndarray,
 
         scaler = StandardScaler()
         X_tr = scaler.fit_transform(X_tr)
-        X_te = scaler.transform(X_te)
+        X_te = scaler.transform(X_te)   
 
         model.fit(X_tr, y_tr)
 
