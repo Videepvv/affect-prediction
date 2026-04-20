@@ -1,0 +1,26 @@
+Loading: ../rawdata/transcripts_prosody_face/reports_agg_5s_windows_transcripts_hsemotion.csv
+Loaded 1017 samples (359 labeled, 658 unlabeled)
+Face model: hsemotion
+Found 6400 HSEmotion feature columns
+======================================================================
+Multimodal Binary One-vs-Rest Affect Classification
+Face model: hsemotion
+======================================================================
+
+Skipping states with <10 samples: ['Engaged', 'Sure', 'Happy', 'Funny', 'Amused', 'Anticipation', 'Motivated', 'Annoyed', 'Certain', 'Agreeable', 'Elated', 'Accomplished', 'Lol', 'Humor', 'Agreement', 'Focused', 'Planning']
+
+Target states: ['Optimistic', 'Curious', 'Confused', 'Conflicted', 'Surprised', 'Disengaged', 'Frustrated']
+Resampling seeds: 5
+  Optimistic: 91 positive samples
+  Curious: 82 positive samples
+  Confused: 66 positive samples
+  Conflicted: 24 positive samples
+  Surprised: 22 positive samples
+  Disengaged: 21 positive samples
+  Frustrated: 19 positive samples
+Unlabeled pool: 658 samples
+
+Precomputing features...
+  Prosodic features: 88 columns
+  Loading SentenceTransformer: all-mpnet-base-v2
+  Encoding 1017 texts...
