@@ -1,0 +1,259 @@
+````Loading: ../rawdata/transcripts_prosody_face/reports_agg_5s_windows_transcripts_hsemotion.csv
+Loaded 1017 samples (359 labeled, 658 unlabeled)
+Face model: openface3
+Found 6448 OpenFace feature columns
+======================================================================
+Multimodal Binary Classification with Optuna Hyperparameter Search
+Face model: openface3
+======================================================================
+
+Skipping states with <10 samples: ['Engaged', 'Sure', 'Happy', 'Funny', 'Amused', 'Anticipation', 'Motivated', 'Annoyed', 'Certain', 'Agreeable', 'Elated', 'Accomplished', 'Lol', 'Humor', 'Agreement', 'Focused', 'Planning']
+
+Target states: ['Optimistic', 'Curious', 'Confused', 'Conflicted', 'Surprised', 'Disengaged', 'Frustrated']
+Optuna trials per config: 50
+Parallel jobs: 32
+Seeds during search: 3
+Seeds for final eval: 5
+  Optimistic: 91 positive samples
+  Curious: 82 positive samples
+  Confused: 66 positive samples
+  Conflicted: 24 positive samples
+  Surprised: 22 positive samples
+  Disengaged: 21 positive samples
+  Frustrated: 19 positive samples
+Unlabeled pool: 658 samples
+
+Precomputing features...
+  Prosodic features: 88 columns
+  Loading SentenceTransformer: all-mpnet-base-v2
+  Encoding 1017 texts...
+  Transcript embeddings: (1017, 768)
+  Face features (openface3): 6448 columns
+
+Modality ablation (7 configs):
+  prosodic: 88 features
+  transcript: 768 features
+  face: 6448 features
+  prosodic+transcript: 856 features
+  prosodic+face: 6536 features
+  transcript+face: 7216 features
+  all: 7304 features
+
+────────────────────────────────────────────────────────────
+State: Optimistic (n=91)
+────────────────────────────────────────────────────────────
+
+[1/147] Optimistic | prosodic | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.617
+  Best params: {'lr_C': 0.023834023062092376, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.617±0.000  F1: 0.554±0.000
+  Per-group: G2=0.50  G3=0.50  G4=0.50  G5=0.50  G6=0.50  G7=0.50  G8=0.50  G9=0.50  G10=0.50
+
+[2/147] Optimistic | prosodic | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.549
+  Best params: {'rf_n_estimators': 350, 'rf_max_depth': 18, 'rf_min_samples_split': 20, 'rf_min_samples_leaf': 6, 'rf_max_features': 'sqrt'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.549±0.000  F1: 0.552±0.000
+  Per-group: G2=0.52  G3=0.61  G4=0.75  G5=0.90  G6=0.69  G7=0.51  G8=0.48  G9=0.77  G10=0.58
+
+[3/147] Optimistic | prosodic | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.502
+  Best params: {'svm_C': 1.8633943663883898, 'svm_kernel': 'rbf', 'svm_gamma': 'scale'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.502±0.000  F1: 0.509±0.000
+  Per-group: G2=0.54  G3=0.62  G4=0.74  G5=1.00  G6=0.55  G7=0.50  G8=0.56  G9=0.47  G10=0.71
+
+[4/147] Optimistic | transcript | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.626
+  Best params: {'lr_C': 0.018502156082845143, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.626±0.000  F1: 0.554±0.000
+  Per-group: G2=0.50  G3=0.50  G4=0.50  G5=0.50  G6=0.50  G7=0.50  G8=0.50  G9=0.50  G10=0.50
+
+[5/147] Optimistic | transcript | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.540
+  Best params: {'rf_n_estimators': 50, 'rf_max_depth': 22, 'rf_min_samples_split': 18, 'rf_min_samples_leaf': 3, 'rf_max_features': 'sqrt'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.540±0.000  F1: 0.567±0.000
+  Per-group: G2=0.66  G3=0.48  G4=0.52  G5=0.75  G6=0.45  G7=0.58  G8=0.45  G9=0.80  G10=0.62
+
+[6/147] Optimistic | transcript | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.537
+  Best params: {'svm_C': 0.9412145550801206, 'svm_kernel': 'linear'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.537±0.000  F1: 0.619±0.000
+  Per-group: G2=0.64  G3=0.57  G4=0.41  G5=0.65  G6=0.52  G7=0.56  G8=0.64  G9=0.67  G10=0.67
+
+[7/147] Optimistic | face | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.654
+  Best params: {'lr_C': 0.00010606608177354906, 'lr_penalty': 'l2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.654±0.000  F1: 0.591±0.000
+  Per-group: G2=0.82  G3=0.77  G4=0.52  G5=0.75  G6=0.74  G7=0.70  G8=0.54  G9=0.40  G10=0.83
+
+[8/147] Optimistic | face | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.604
+  Best params: {'rf_n_estimators': 400, 'rf_max_depth': 14, 'rf_min_samples_split': 6, 'rf_min_samples_leaf': 10, 'rf_max_features': 'log2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.604±0.000  F1: 0.599±0.000
+  Per-group: G2=0.76  G3=0.75  G4=0.53  G5=0.45  G6=0.73  G7=0.73  G8=0.52  G9=0.33  G10=0.62
+
+[9/147] Optimistic | face | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.607
+  Best params: {'svm_C': 0.0016040322017609318, 'svm_kernel': 'linear'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.607±0.000  F1: 0.543±0.000
+  Per-group: G2=0.73  G3=0.78  G4=0.48  G5=0.95  G6=0.71  G7=0.67  G8=0.51  G9=0.33  G10=0.67
+
+[10/147] Optimistic | prosodic+transcript | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.606
+  Best params: {'lr_C': 0.611187866876374, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.606±0.000  F1: 0.539±0.000
+  Per-group: G2=0.50  G3=0.75  G4=0.46  G5=0.65  G6=0.62  G7=0.54  G8=0.78  G9=0.70  G10=0.50
+
+[11/147] Optimistic | prosodic+transcript | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.522
+  Best params: {'rf_n_estimators': 50, 'rf_max_depth': 22, 'rf_min_samples_split': 6, 'rf_min_samples_leaf': 7, 'rf_max_features': 'log2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.522±0.000  F1: 0.526±0.000
+  Per-group: G2=0.56  G3=0.70  G4=0.59  G5=0.40  G6=0.41  G7=0.52  G8=0.58  G9=0.80  G10=0.67
+
+[12/147] Optimistic | prosodic+transcript | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.614
+  Best params: {'svm_C': 0.017425675887163258, 'svm_kernel': 'poly', 'svm_degree': 4, 'svm_gamma_poly': 'scale'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.614±0.000  F1: 0.307±0.000
+  Per-group: G2=0.42  G3=0.59  G4=0.56  G5=0.30  G6=0.58  G7=0.44  G8=0.59  G9=0.27  G10=0.75
+
+[13/147] Optimistic | prosodic+face | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.654
+  Best params: {'lr_C': 0.00016385855377642198, 'lr_penalty': 'l2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.654±0.000  F1: 0.586±0.000
+  Per-group: G2=0.82  G3=0.79  G4=0.55  G5=0.90  G6=0.75  G7=0.67  G8=0.53  G9=0.40  G10=0.88
+
+[14/147] Optimistic | prosodic+face | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.612
+  Best params: {'rf_n_estimators': 150, 'rf_max_depth': 21, 'rf_min_samples_split': 19, 'rf_min_samples_leaf': 4, 'rf_max_features': 'log2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.612±0.000  F1: 0.600±0.000
+  Per-group: G2=0.77  G3=0.75  G4=0.55  G5=0.40  G6=0.76  G7=0.70  G8=0.44  G9=0.30  G10=0.62
+
+[15/147] Optimistic | prosodic+face | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.644
+  Best params: {'svm_C': 6.039983605426728, 'svm_kernel': 'poly', 'svm_degree': 3, 'svm_gamma_poly': 'auto'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.644±0.000  F1: 0.349±0.000
+  Per-group: G2=0.89  G3=0.75  G4=0.59  G5=1.00  G6=0.69  G7=0.73  G8=0.61  G9=0.70  G10=0.71
+
+[16/147] Optimistic | transcript+face | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.642
+  Best params: {'lr_C': 0.0005324859881007115, 'lr_penalty': 'l2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.642±0.000  F1: 0.592±0.000
+  Per-group: G2=0.79  G3=0.79  G4=0.57  G5=0.90  G6=0.69  G7=0.60  G8=0.55  G9=0.40  G10=0.88
+
+[17/147] Optimistic | transcript+face | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.602
+  Best params: {'rf_n_estimators': 250, 'rf_max_depth': 29, 'rf_min_samples_split': 8, 'rf_min_samples_leaf': 9, 'rf_max_features': 'sqrt'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.602±0.000  F1: 0.608±0.000
+  Per-group: G2=0.84  G3=0.82  G4=0.52  G5=0.55  G6=0.63  G7=0.73  G8=0.47  G9=0.40  G10=0.67
+
+[18/147] Optimistic | transcript+face | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.655
+  Best params: {'svm_C': 5.071271463507192, 'svm_kernel': 'poly', 'svm_degree': 3, 'svm_gamma_poly': 'scale'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.655±0.000  F1: 0.403±0.000
+  Per-group: G2=0.87  G3=0.78  G4=0.59  G5=0.85  G6=0.67  G7=0.73  G8=0.52  G9=0.57  G10=0.79
+
+[19/147] Optimistic | all | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.644
+  Best params: {'lr_C': 3.8126145336780546, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.644±0.000  F1: 0.607±0.000
+  Per-group: G2=0.74  G3=0.83  G4=0.67  G5=0.85  G6=0.58  G7=0.70  G8=0.58  G9=0.47  G10=0.79
+
+[20/147] Optimistic | all | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.600
+  Best params: {'rf_n_estimators': 500, 'rf_max_depth': 3, 'rf_min_samples_split': 20, 'rf_min_samples_leaf': 3, 'rf_max_features': 'sqrt'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.600±0.000  F1: 0.578±0.000
+  Per-group: G2=0.76  G3=0.78  G4=0.56  G5=0.50  G6=0.67  G7=0.75  G8=0.50  G9=0.37  G10=0.62
+
+[21/147] Optimistic | all | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.589
+  Best params: {'svm_C': 3.683711488237261, 'svm_kernel': 'linear'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.589±0.000  F1: 0.606±0.000
+  Per-group: G2=0.68  G3=0.82  G4=0.78  G5=0.55  G6=0.51  G7=0.68  G8=0.52  G9=0.67  G10=0.62
+
+────────────────────────────────────────────────────────────
+State: Curious (n=82)
+────────────────────────────────────────────────────────────
+
+[22/147] Curious | prosodic | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.541
+  Best params: {'lr_C': 0.006785493772732955, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.541±0.000  F1: 0.270±0.000
+  Per-group: G2=0.50  G3=0.50  G4=0.50  G5=0.50  G6=0.50  G7=0.50  G8=0.50  G9=0.50  G10=0.50
+
+[23/147] Curious | prosodic | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.460
+  Best params: {'rf_n_estimators': 50, 'rf_max_depth': 21, 'rf_min_samples_split': 12, 'rf_min_samples_leaf': 6, 'rf_max_features': 'log2'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.460±0.000  F1: 0.491±0.000
+  Per-group: G2=0.64  G3=0.56  G4=0.55  G5=0.88  G6=0.53  G7=0.51  G8=0.40  G9=0.62  G10=0.47
+
+[24/147] Curious | prosodic | SVM
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.580
+  Best params: {'svm_C': 0.2106834786962945, 'svm_kernel': 'rbf', 'svm_gamma': 'scale'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.580±0.000  F1: 0.403±0.000
+  Per-group: G2=0.58  G3=0.60  G4=0.55  G5=0.12  G6=0.54  G7=0.53  G8=0.90  G9=0.62  G10=0.47
+
+[25/147] Curious | transcript | LogisticRegression
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.610
+  Best params: {'lr_C': 0.1688368005949312, 'lr_penalty': 'l1'}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.610±0.000  F1: 0.566±0.000
+  Per-group: G2=0.67  G3=0.71  G4=0.64  G5=0.69  G6=0.47  G7=0.30  G8=0.57  G9=0.91  G10=0.69
+
+[26/147] Curious | transcript | RandomForest
+  Running Optuna search (50 trials, 32 parallel)...
+  Best search AUROC: 0.555
+  Best params: {'rf_n_estimators': 150, 'rf_max_depth': 30, 'rf_min_samples_split': 7, 'rf_min_samples_leaf': 10, 'rf_max_features': None}
+  Running final evaluation (5 seeds)...
+  Final AUROC: 0.555±0.000  F1: 0.521±0.000
+  Per-group: G2=0.69  G3=0.76  G4=0.58  G5=0.44  G6=0.40  G7=0.45  G8=0.67  G9=0.76  G10=0.59
+
+[27/147] Curious | transcript | SVM
+  Running Optuna search (50 trials, 32 parallel)...
