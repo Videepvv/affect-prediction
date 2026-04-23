@@ -72,8 +72,8 @@ def main():
         help="Number of Optuna trials per config (default: 25)"
     )
     parser.add_argument(
-        "--n-jobs", type=int, default=64,
-        help="Number of parallel Optuna jobs (default: 64)"
+        "--n-jobs", type=int, default=24,
+        help="Number of parallel Optuna jobs per window (default: 24, total ~96 with 4 windows)"
     )
     parser.add_argument(
         "--n-seeds-search", type=int, default=3,
@@ -95,6 +95,10 @@ def main():
         "--l2-normalize", action="store_true",
         help="L2-normalize each modality vector before concatenation"
     )
+    parser.add_argument(
+        "--timeout", type=int, default=480,
+        help="Timeout in seconds per Optuna search (default: 480 = 8 min)"
+    )
     
     args = parser.parse_args()
     
@@ -104,6 +108,7 @@ def main():
         '--n-jobs', str(args.n_jobs),
         '--n-seeds-search', str(args.n_seeds_search),
         '--n-seeds-final', str(args.n_seeds_final),
+        '--timeout', str(args.timeout),
     ]
     if args.states:
         extra_args.extend(['--states'] + args.states)
@@ -123,16 +128,30 @@ def main():
     print(f"Parallel jobs: {args.n_jobs}")
     print(f"Face separation: {'disabled' if args.no_separate_face else 'enabled (face_emb + face_au)'}")
     print(f"L2 modality normalization: {'enabled' if args.l2_normalize else 'disabled'}")
-    print(f"Mode: {'sequential' if args.sequential else 'parallel (one window at a time)'}")
+    print(f"Timeout per search: {args.timeout}s ({args.timeout//60} min)")
+    print(f"Mode: {'sequential' if args.sequential else 'parallel (all windows at once)'}")
     print("="*60)
     
     start_all = datetime.now()
     results = []
     
-    # Run sequentially (recommended - each already uses parallel Optuna)
-    for window, file_path in files_to_run:
-        result = run_ablation(window, file_path, extra_args)
-        results.append(result)
+    if args.sequential:
+        # Run one window at a time
+        for window, file_path in files_to_run:
+            result = run_ablation(window, file_path, extra_args)
+            results.append(result)
+    else:
+        # Run all windows in parallel (each gets its own process)
+        print(f"\nLaunching {len(files_to_run)} windows in parallel...")
+        with ProcessPoolExecutor(max_workers=len(files_to_run)) as executor:
+            futures = {
+                executor.submit(run_ablation, window, file_path, extra_args): window
+                for window, file_path in files_to_run
+            }
+            for future in as_completed(futures):
+                result = future.result()
+                results.append(result)
+                print(f"\n>>> Completed: {result['window']} in {result['duration']}")
     
     end_all = datetime.now()
     total_duration = end_all - start_all

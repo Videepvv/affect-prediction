@@ -776,8 +776,8 @@ def main():
         help="Number of seeds for final evaluation (default: 5)"
     )
     parser.add_argument(
-        "--timeout", type=int, default=None,
-        help="Timeout in seconds per configuration (default: no timeout)"
+        "--timeout", type=int, default=480,
+        help="Timeout in seconds per Optuna search (default: 480 = 8 min)"
     )
     parser.add_argument(
         "--embedding-model", default='all-mpnet-base-v2',
