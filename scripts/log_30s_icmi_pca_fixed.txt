@@ -311,3 +311,2751 @@ State: Optimistic (n=90)
     fold 7/9 (G8): AUROC=0.500  inner_best=0.543  [26s]
     fold 8/9 (G9): AUROC=0.286  inner_best=0.531  [38s]
     fold 9/9 (G10): AUROC=0.500  inner_best=0.541  [26s]
+    fold 1/9 (G2): AUROC=0.252  inner_best=0.612  [17s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.621  [24s]
+    fold 3/9 (G4): AUROC=0.492  inner_best=0.540  [43s]
+    fold 4/9 (G5): AUROC=0.563  inner_best=0.588  [66s]
+    fold 5/9 (G6): AUROC=0.365  inner_best=0.564  [61s]
+    fold 6/9 (G7): AUROC=0.529  inner_best=0.547  [65s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.535  [26s]
+    fold 8/9 (G9): AUROC=0.646  inner_best=0.557  [66s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.588  [28s]
+    fold 1/9 (G2): AUROC=0.456  inner_best=0.521  [17s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.584  [25s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.567  [27s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.605  [27s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.520  [16s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.513  [18s]
+    fold 7/9 (G8): AUROC=0.469  inner_best=0.510  [37s]
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.543  [33s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.606  [28s]
+  AUROC: 0.410±0.028  F1: 0.383
+  Per-group: G2=0.40  G3=0.50  G4=0.36  G5=0.52  G6=0.46  G7=0.51  G8=0.49  G9=0.53  G10=0.50
+
+[10/112] Optimistic | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=0.282  inner_best=0.524  [13s]
+    fold 2/9 (G3): AUROC=0.497  inner_best=0.462  [13s]
+    fold 3/9 (G4): AUROC=0.528  inner_best=0.498  [14s]
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.464  [14s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.507  [13s]
+    fold 6/9 (G7): AUROC=0.543  inner_best=0.477  [13s]
+    fold 7/9 (G8): AUROC=0.469  inner_best=0.440  [14s]
+    fold 8/9 (G9): AUROC=0.471  inner_best=0.516  [15s]
+    fold 9/9 (G10): AUROC=0.617  inner_best=0.433  [15s]
+    fold 1/9 (G2): AUROC=0.244  inner_best=0.585  [13s]
+    fold 2/9 (G3): AUROC=0.376  inner_best=0.599  [13s]
+    fold 3/9 (G4): AUROC=0.421  inner_best=0.515  [14s]
+    fold 4/9 (G5): AUROC=0.627  inner_best=0.510  [14s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.472  [13s]
+    fold 6/9 (G7): AUROC=0.443  inner_best=0.519  [13s]
+    fold 7/9 (G8): AUROC=0.542  inner_best=0.501  [15s]
+    fold 8/9 (G9): AUROC=0.400  inner_best=0.518  [13s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.513  [14s]
+    fold 1/9 (G2): AUROC=0.735  inner_best=0.562  [13s]
+    fold 2/9 (G3): AUROC=0.383  inner_best=0.498  [13s]
+    fold 3/9 (G4): AUROC=0.565  inner_best=0.505  [13s]
+    fold 4/9 (G5): AUROC=0.486  inner_best=0.516  [13s]
+    fold 5/9 (G6): AUROC=0.493  inner_best=0.557  [13s]
+    fold 6/9 (G7): AUROC=0.856  inner_best=0.457  [12s]
+    fold 7/9 (G8): AUROC=0.594  inner_best=0.463  [16s]
+    fold 8/9 (G9): AUROC=0.717  inner_best=0.540  [13s]
+    fold 9/9 (G10): AUROC=0.488  inner_best=0.489  [13s]
+  AUROC: 0.448±0.017  F1: 0.502
+  Per-group: G2=0.42  G3=0.42  G4=0.50  G5=0.53  G6=0.55  G7=0.61  G8=0.53  G9=0.53  G10=0.70
+
+[11/112] Optimistic | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.521  inner_best=0.577  [41s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.497  inner_best=0.513  [82s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.370  inner_best=0.526  [89s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.800  inner_best=0.498  [90s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.737  inner_best=0.631  [78s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.729  inner_best=0.509  [87s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.587  [39s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.643  inner_best=0.514  [38s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=0.438  inner_best=0.511  [90s] face_pca=128 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.551  [42s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.621  [40s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.491  [39s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.530  [44s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.587  inner_best=0.578  [40s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.490  [41s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.535  [44s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.462  inner_best=0.536  [43s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.548  [44s] face_pca=128 total_d=7168
+    fold 1/9 (G2): AUROC=0.544  inner_best=0.500  [37s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.575  [37s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.592  [38s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.572  [41s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.582  inner_best=0.599  [84s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.536  [41s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.391  inner_best=0.482  [77s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.526  [39s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.598  [39s] face_pca=128 total_d=7168
+  AUROC: 0.499±0.028  F1: 0.396
+  Per-group: G2=0.52  G3=0.50  G4=0.46  G5=0.60  G6=0.64  G7=0.58  G8=0.46  G9=0.53  G10=0.48
+
+[12/112] Optimistic | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.454  inner_best=0.580  [40s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.472  inner_best=0.522  [40s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.204  inner_best=0.512  [42s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.711  inner_best=0.460  [42s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.717  inner_best=0.526  [40s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.657  inner_best=0.464  [44s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.594  inner_best=0.459  [43s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.243  inner_best=0.568  [41s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.465  [40s] face_pca=128 total_d=7168
+    fold 1/9 (G2): AUROC=0.319  inner_best=0.594  [41s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.395  inner_best=0.485  [40s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.587  inner_best=0.469  [41s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.651  inner_best=0.511  [43s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.524  inner_best=0.542  [40s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.486  inner_best=0.490  [41s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.479  inner_best=0.484  [44s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.477  inner_best=0.473  [42s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.473  [44s] face_pca=128 total_d=7168
+    fold 1/9 (G2): AUROC=0.721  inner_best=0.568  [40s] face_pca=128 total_d=7168
+    fold 2/9 (G3): AUROC=0.417  inner_best=0.518  [40s] face_pca=128 total_d=7168
+    fold 3/9 (G4): AUROC=0.491  inner_best=0.437  [42s] face_pca=128 total_d=7168
+    fold 4/9 (G5): AUROC=0.472  inner_best=0.477  [44s] face_pca=128 total_d=7168
+    fold 5/9 (G6): AUROC=0.293  inner_best=0.549  [41s] face_pca=128 total_d=7168
+    fold 6/9 (G7): AUROC=0.688  inner_best=0.497  [41s] face_pca=128 total_d=7168
+    fold 7/9 (G8): AUROC=0.359  inner_best=0.488  [43s] face_pca=128 total_d=7168
+    fold 8/9 (G9): AUROC=0.800  inner_best=0.510  [41s] face_pca=128 total_d=7168
+    fold 9/9 (G10): AUROC=0.650  inner_best=0.500  [44s] face_pca=128 total_d=7168
+  AUROC: 0.450±0.005  F1: 0.458
+  Per-group: G2=0.50  G3=0.43  G4=0.43  G5=0.61  G6=0.51  G7=0.61  G8=0.48  G9=0.51  G10=0.72
+
+[13/112] Optimistic | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.555  [27s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.472  [29s]
+    fold 3/9 (G4): AUROC=0.565  inner_best=0.440  [36s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.515  [19s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.559  [19s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.484  [19s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.564  [29s]
+    fold 8/9 (G9): AUROC=0.286  inner_best=0.530  [39s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.541  [28s]
+    fold 1/9 (G2): AUROC=0.328  inner_best=0.628  [41s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.621  [23s]
+    fold 3/9 (G4): AUROC=0.524  inner_best=0.558  [42s]
+    fold 4/9 (G5): AUROC=0.651  inner_best=0.568  [63s]
+    fold 5/9 (G6): AUROC=0.529  inner_best=0.593  [54s]
+    fold 6/9 (G7): AUROC=0.600  inner_best=0.598  [53s]
+    fold 7/9 (G8): AUROC=0.729  inner_best=0.570  [53s]
+    fold 8/9 (G9): AUROC=0.723  inner_best=0.565  [58s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.588  [25s]
+    fold 1/9 (G2): AUROC=0.559  inner_best=0.544  [16s]
+    fold 2/9 (G3): AUROC=0.422  inner_best=0.600  [26s]
+    fold 3/9 (G4): AUROC=0.454  inner_best=0.586  [25s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.605  [25s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.529  [16s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.536  [24s]
+    fold 7/9 (G8): AUROC=0.484  inner_best=0.539  [18s]
+    fold 8/9 (G9): AUROC=0.317  inner_best=0.574  [62s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.606  [26s]
+  AUROC: 0.462±0.073  F1: 0.443
+  Per-group: G2=0.46  G3=0.47  G4=0.51  G5=0.55  G6=0.51  G7=0.53  G8=0.57  G9=0.44  G10=0.50
+
+[14/112] Optimistic | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=0.294  inner_best=0.569  [13s]
+    fold 2/9 (G3): AUROC=0.405  inner_best=0.471  [13s]
+    fold 3/9 (G4): AUROC=0.519  inner_best=0.463  [13s]
+    fold 4/9 (G5): AUROC=0.600  inner_best=0.453  [13s]
+    fold 5/9 (G6): AUROC=0.631  inner_best=0.481  [12s]
+    fold 6/9 (G7): AUROC=0.657  inner_best=0.446  [13s]
+    fold 7/9 (G8): AUROC=0.656  inner_best=0.439  [13s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.541  [13s]
+    fold 9/9 (G10): AUROC=0.562  inner_best=0.457  [13s]
+    fold 1/9 (G2): AUROC=0.328  inner_best=0.601  [13s]
+    fold 2/9 (G3): AUROC=0.419  inner_best=0.554  [12s]
+    fold 3/9 (G4): AUROC=0.484  inner_best=0.534  [12s]
+    fold 4/9 (G5): AUROC=0.587  inner_best=0.494  [13s]
+    fold 5/9 (G6): AUROC=0.519  inner_best=0.496  [12s]
+    fold 6/9 (G7): AUROC=0.343  inner_best=0.502  [13s]
+    fold 7/9 (G8): AUROC=0.583  inner_best=0.522  [13s]
+    fold 8/9 (G9): AUROC=0.569  inner_best=0.519  [13s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.478  [13s]
+    fold 1/9 (G2): AUROC=0.691  inner_best=0.568  [13s]
+    fold 2/9 (G3): AUROC=0.322  inner_best=0.499  [12s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.475  [13s]
+    fold 4/9 (G5): AUROC=0.444  inner_best=0.461  [12s]
+    fold 5/9 (G6): AUROC=0.560  inner_best=0.550  [11s]
+    fold 6/9 (G7): AUROC=0.650  inner_best=0.472  [13s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.516  [13s]
+    fold 8/9 (G9): AUROC=0.650  inner_best=0.521  [13s]
+    fold 9/9 (G10): AUROC=0.625  inner_best=0.476  [13s]
+  AUROC: 0.457±0.001  F1: 0.481
+  Per-group: G2=0.44  G3=0.38  G4=0.48  G5=0.54  G6=0.57  G7=0.55  G8=0.58  G9=0.57  G10=0.73
+
+[15/112] Optimistic | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.496  inner_best=0.574  [40s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.492  inner_best=0.509  [91s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.352  inner_best=0.526  [99s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.800  inner_best=0.498  [102s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.657  inner_best=0.628  [87s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.729  inner_best=0.509  [98s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.587  [42s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.657  inner_best=0.512  [43s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=0.406  inner_best=0.510  [103s] face_pca=128 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.551  [45s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.621  [41s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.491  [44s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.530  [45s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.579  [95s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.490  [44s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.535  [44s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.477  inner_best=0.527  [43s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.548  [48s] face_pca=128 total_d=7304
+    fold 1/9 (G2): AUROC=0.544  inner_best=0.477  [96s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.575  [39s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.592  [41s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.580  [41s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.560  inner_best=0.595  [91s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.536  [41s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.406  inner_best=0.482  [90s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.526  [41s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.598  [42s] face_pca=128 total_d=7304
+  AUROC: 0.492±0.029  F1: 0.400
+  Per-group: G2=0.51  G3=0.50  G4=0.45  G5=0.60  G6=0.60  G7=0.58  G8=0.47  G9=0.54  G10=0.47
+
+[16/112] Optimistic | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.395  inner_best=0.551  [41s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.359  inner_best=0.535  [40s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.185  inner_best=0.481  [42s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.689  inner_best=0.467  [43s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.742  inner_best=0.493  [41s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.571  inner_best=0.455  [43s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.484  inner_best=0.449  [43s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.271  inner_best=0.547  [42s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=0.578  inner_best=0.460  [43s] face_pca=128 total_d=7304
+    fold 1/9 (G2): AUROC=0.370  inner_best=0.579  [42s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.386  inner_best=0.486  [43s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.524  inner_best=0.481  [42s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.635  inner_best=0.474  [44s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.519  inner_best=0.505  [40s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.414  inner_best=0.442  [42s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.542  inner_best=0.468  [43s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.615  inner_best=0.477  [43s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.453  [45s] face_pca=128 total_d=7304
+    fold 1/9 (G2): AUROC=0.676  inner_best=0.537  [43s] face_pca=128 total_d=7304
+    fold 2/9 (G3): AUROC=0.394  inner_best=0.513  [41s] face_pca=128 total_d=7304
+    fold 3/9 (G4): AUROC=0.389  inner_best=0.427  [42s] face_pca=128 total_d=7304
+    fold 4/9 (G5): AUROC=0.444  inner_best=0.490  [43s] face_pca=128 total_d=7304
+    fold 5/9 (G6): AUROC=0.538  inner_best=0.522  [40s] face_pca=128 total_d=7304
+    fold 6/9 (G7): AUROC=0.613  inner_best=0.435  [43s] face_pca=128 total_d=7304
+    fold 7/9 (G8): AUROC=0.484  inner_best=0.456  [42s] face_pca=128 total_d=7304
+    fold 8/9 (G9): AUROC=0.633  inner_best=0.493  [42s] face_pca=128 total_d=7304
+    fold 9/9 (G10): AUROC=0.650  inner_best=0.497  [43s] face_pca=128 total_d=7304
+  AUROC: 0.435±0.011  F1: 0.463
+  Per-group: G2=0.48  G3=0.38  G4=0.37  G5=0.59  G6=0.60  G7=0.53  G8=0.50  G9=0.51  G10=0.74
+
+────────────────────────────────────────────────────────────
+State: Confused (n=59)
+────────────────────────────────────────────────────────────
+
+[17/112] Confused | prosodic (88d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.659  inner_best=0.605  [1s]
+    fold 2/9 (G3): AUROC=0.591  inner_best=0.568  [3s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.566  [2s]
+    fold 4/9 (G5): AUROC=0.333  inner_best=0.571  [2s]
+    fold 5/9 (G6): AUROC=0.430  inner_best=0.600  [1s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.571  [2s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.573  [3s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.627  [2s]
+    fold 9/9 (G10): AUROC=0.200  inner_best=0.633  [3s]
+    fold 1/9 (G2): AUROC=0.643  inner_best=0.638  [4s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.571  [2s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.569  [2s]
+    fold 4/9 (G5): AUROC=0.208  inner_best=0.469  [2s]
+    fold 5/9 (G6): AUROC=0.591  inner_best=0.575  [3s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.610  [1s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.566  [1s]
+    fold 8/9 (G9): AUROC=0.400  inner_best=0.509  [2s]
+    fold 9/9 (G10): AUROC=0.233  inner_best=0.580  [4s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.566  [2s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.593  [1s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.625  [2s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.547  [2s]
+    fold 5/9 (G6): AUROC=0.455  inner_best=0.623  [2s]
+    fold 6/9 (G7): AUROC=0.688  inner_best=0.563  [2s]
+    fold 7/9 (G8): AUROC=0.833  inner_best=0.617  [2s]
+    fold 8/9 (G9): AUROC=0.364  inner_best=0.573  [2s]
+    fold 9/9 (G10): AUROC=0.333  inner_best=0.566  [2s]
+  AUROC: 0.495±0.060  F1: 0.547
+  Per-group: G2=0.60  G3=0.53  G4=0.56  G5=0.31  G6=0.49  G7=0.56  G8=0.61  G9=0.42  G10=0.26
+
+[18/112] Confused | prosodic (88d) | XGBoost
+    fold 1/9 (G2): AUROC=0.659  inner_best=0.608  [9s]
+    fold 2/9 (G3): AUROC=0.439  inner_best=0.658  [9s]
+    fold 3/9 (G4): AUROC=0.292  inner_best=0.613  [9s]
+    fold 4/9 (G5): AUROC=0.133  inner_best=0.599  [9s]
+    fold 5/9 (G6): AUROC=0.570  inner_best=0.641  [9s]
+    fold 6/9 (G7): AUROC=0.700  inner_best=0.583  [9s]
+    fold 7/9 (G8): AUROC=0.750  inner_best=0.600  [9s]
+    fold 8/9 (G9): AUROC=0.543  inner_best=0.590  [9s]
+    fold 9/9 (G10): AUROC=0.800  inner_best=0.558  [10s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.486  [9s]
+    fold 2/9 (G3): AUROC=0.227  inner_best=0.520  [9s]
+    fold 3/9 (G4): AUROC=0.481  inner_best=0.445  [9s]
+    fold 4/9 (G5): AUROC=0.250  inner_best=0.544  [9s]
+    fold 5/9 (G6): AUROC=0.636  inner_best=0.571  [9s]
+    fold 6/9 (G7): AUROC=0.580  inner_best=0.426  [9s]
+    fold 7/9 (G8): AUROC=0.292  inner_best=0.442  [9s]
+    fold 8/9 (G9): AUROC=0.240  inner_best=0.485  [9s]
+    fold 9/9 (G10): AUROC=0.567  inner_best=0.558  [9s]
+    fold 1/9 (G2): AUROC=0.350  inner_best=0.599  [9s]
+    fold 2/9 (G3): AUROC=0.341  inner_best=0.569  [9s]
+    fold 3/9 (G4): AUROC=0.357  inner_best=0.618  [9s]
+    fold 4/9 (G5): AUROC=0.600  inner_best=0.584  [9s]
+    fold 5/9 (G6): AUROC=0.636  inner_best=0.551  [9s]
+    fold 6/9 (G7): AUROC=0.637  inner_best=0.557  [9s]
+    fold 7/9 (G8): AUROC=0.542  inner_best=0.587  [10s]
+    fold 8/9 (G9): AUROC=0.345  inner_best=0.599  [9s]
+    fold 9/9 (G10): AUROC=0.778  inner_best=0.568  [9s]
+  AUROC: 0.500±0.092  F1: 0.470
+  Per-group: G2=0.50  G3=0.34  G4=0.38  G5=0.33  G6=0.61  G7=0.64  G8=0.53  G9=0.38  G10=0.71
+
+[19/112] Confused | transcript (768d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.659  inner_best=0.599  [10s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.515  [15s]
+    fold 3/9 (G4): AUROC=0.458  inner_best=0.621  [39s]
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.648  [11s]
+    fold 5/9 (G6): AUROC=0.669  inner_best=0.561  [10s]
+    fold 6/9 (G7): AUROC=0.613  inner_best=0.598  [10s]
+    fold 7/9 (G8): AUROC=0.525  inner_best=0.581  [13s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.627  [10s]
+    fold 9/9 (G10): AUROC=0.133  inner_best=0.655  [11s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [10s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.571  [9s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.625  [10s]
+    fold 4/9 (G5): AUROC=0.292  inner_best=0.511  [10s]
+    fold 5/9 (G6): AUROC=0.379  inner_best=0.468  [22s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.644  [10s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.576  [16s]
+    fold 8/9 (G9): AUROC=0.360  inner_best=0.634  [23s]
+    fold 9/9 (G10): AUROC=0.033  inner_best=0.544  [23s]
+    fold 1/9 (G2): AUROC=0.650  inner_best=0.538  [10s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.593  [10s]
+    fold 3/9 (G4): AUROC=0.238  inner_best=0.621  [17s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.563  [10s]
+    fold 5/9 (G6): AUROC=0.538  inner_best=0.546  [9s]
+    fold 6/9 (G7): AUROC=0.213  inner_best=0.589  [26s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.593  [15s]
+    fold 8/9 (G9): AUROC=0.636  inner_best=0.536  [9s]
+    fold 9/9 (G10): AUROC=0.222  inner_best=0.576  [11s]
+  AUROC: 0.463±0.038  F1: 0.541
+  Per-group: G2=0.60  G3=0.50  G4=0.40  G5=0.39  G6=0.53  G7=0.44  G8=0.51  G9=0.50  G10=0.13
+
+[20/112] Confused | transcript (768d) | XGBoost
+    fold 1/9 (G2): AUROC=0.523  inner_best=0.668  [10s]
+    fold 2/9 (G3): AUROC=0.727  inner_best=0.571  [10s]
+    fold 3/9 (G4): AUROC=0.792  inner_best=0.634  [10s]
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.676  [12s]
+    fold 5/9 (G6): AUROC=0.868  inner_best=0.477  [10s]
+    fold 6/9 (G7): AUROC=0.625  inner_best=0.651  [10s]
+    fold 7/9 (G8): AUROC=0.550  inner_best=0.658  [10s]
+    fold 8/9 (G9): AUROC=0.743  inner_best=0.632  [11s]
+    fold 9/9 (G10): AUROC=0.400  inner_best=0.692  [10s]
+    fold 1/9 (G2): AUROC=0.607  inner_best=0.499  [10s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.437  [10s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.495  [10s]
+    fold 4/9 (G5): AUROC=0.375  inner_best=0.536  [10s]
+    fold 5/9 (G6): AUROC=0.470  inner_best=0.479  [10s]
+    fold 6/9 (G7): AUROC=0.580  inner_best=0.495  [10s]
+    fold 7/9 (G8): AUROC=0.083  inner_best=0.548  [10s]
+    fold 8/9 (G9): AUROC=0.440  inner_best=0.510  [11s]
+    fold 9/9 (G10): AUROC=0.167  inner_best=0.534  [11s]
+    fold 1/9 (G2): AUROC=0.550  inner_best=0.476  [10s]
+    fold 2/9 (G3): AUROC=0.273  inner_best=0.529  [11s]
+    fold 3/9 (G4): AUROC=0.476  inner_best=0.581  [10s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.457  [10s]
+    fold 5/9 (G6): AUROC=0.392  inner_best=0.494  [10s]
+    fold 6/9 (G7): AUROC=0.487  inner_best=0.452  [10s]
+    fold 7/9 (G8): AUROC=0.250  inner_best=0.469  [10s]
+    fold 8/9 (G9): AUROC=0.509  inner_best=0.455  [10s]
+    fold 9/9 (G10): AUROC=0.333  inner_best=0.534  [12s]
+  AUROC: 0.523±0.091  F1: 0.496
+  Per-group: G2=0.56  G3=0.50  G4=0.59  G5=0.41  G6=0.58  G7=0.56  G8=0.29  G9=0.56  G10=0.30
+
+[21/112] Confused | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.510  [16s] face_pca=103 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.532  [15s] face_pca=101 total_d=6400
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.459  [18s] face_pca=108 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.458  [18s] face_pca=110 total_d=6400
+    fold 5/9 (G6): AUROC=0.397  inner_best=0.678  [15s] face_pca=96 total_d=6400
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.571  [15s] face_pca=105 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.553  [15s] face_pca=105 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.607  [18s] face_pca=106 total_d=6400
+    fold 9/9 (G10): AUROC=0.600  inner_best=0.542  [17s] face_pca=110 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [17s] face_pca=107 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.553  [17s] face_pca=103 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.619  [17s] face_pca=103 total_d=6400
+    fold 4/9 (G5): AUROC=0.292  inner_best=0.555  [21s] face_pca=107 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.547  [20s] face_pca=101 total_d=6400
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.597  [15s] face_pca=103 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.566  [18s] face_pca=107 total_d=6400
+    fold 8/9 (G9): AUROC=0.360  inner_best=0.532  [19s] face_pca=108 total_d=6400
+    fold 9/9 (G10): AUROC=0.433  inner_best=0.510  [18s] face_pca=105 total_d=6400
+    fold 1/9 (G2): AUROC=0.800  inner_best=0.514  [16s] face_pca=109 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.579  [16s] face_pca=103 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.538  [19s] face_pca=105 total_d=6400
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.494  [16s] face_pca=110 total_d=6400
+    fold 5/9 (G6): AUROC=0.350  inner_best=0.530  [16s] face_pca=94 total_d=6400
+    fold 6/9 (G7): AUROC=0.525  inner_best=0.423  [18s] face_pca=105 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.594  [15s] face_pca=107 total_d=6400
+    fold 8/9 (G9): AUROC=0.382  inner_best=0.608  [16s] face_pca=102 total_d=6400
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.446  [19s] face_pca=109 total_d=6400
+  AUROC: 0.440±0.019  F1: 0.584
+  Per-group: G2=0.60  G3=0.50  G4=0.47  G5=0.40  G6=0.42  G7=0.51  G8=0.50  G9=0.41  G10=0.51
+
+[22/112] Confused | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.727  inner_best=0.489  [32s] face_pca=103 total_d=6400
+    fold 2/9 (G3): AUROC=0.758  inner_best=0.433  [33s] face_pca=101 total_d=6400
+    fold 3/9 (G4): AUROC=0.542  inner_best=0.501  [32s] face_pca=108 total_d=6400
+    fold 4/9 (G5): AUROC=0.867  inner_best=0.468  [33s] face_pca=110 total_d=6400
+    fold 5/9 (G6): AUROC=0.496  inner_best=0.639  [31s] face_pca=96 total_d=6400
+    fold 6/9 (G7): AUROC=0.525  inner_best=0.544  [33s] face_pca=105 total_d=6400
+    fold 7/9 (G8): AUROC=0.650  inner_best=0.497  [32s] face_pca=105 total_d=6400
+    fold 8/9 (G9): AUROC=0.371  inner_best=0.501  [33s] face_pca=106 total_d=6400
+    fold 9/9 (G10): AUROC=0.600  inner_best=0.511  [33s] face_pca=110 total_d=6400
+    fold 1/9 (G2): AUROC=0.607  inner_best=0.551  [32s] face_pca=107 total_d=6400
+    fold 2/9 (G3): AUROC=0.409  inner_best=0.524  [32s] face_pca=103 total_d=6400
+    fold 3/9 (G4): AUROC=0.463  inner_best=0.526  [32s] face_pca=103 total_d=6400
+    fold 4/9 (G5): AUROC=0.917  inner_best=0.576  [33s] face_pca=107 total_d=6400
+    fold 5/9 (G6): AUROC=0.530  inner_best=0.579  [32s] face_pca=101 total_d=6400
+    fold 6/9 (G7): AUROC=0.286  inner_best=0.570  [32s] face_pca=103 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.475  [33s] face_pca=107 total_d=6400
+    fold 8/9 (G9): AUROC=0.320  inner_best=0.526  [32s] face_pca=108 total_d=6400
+    fold 9/9 (G10): AUROC=0.667  inner_best=0.478  [32s] face_pca=105 total_d=6400
+    fold 1/9 (G2): AUROC=0.600  inner_best=0.565  [33s] face_pca=109 total_d=6400
+    fold 2/9 (G3): AUROC=0.659  inner_best=0.550  [33s] face_pca=103 total_d=6400
+    fold 3/9 (G4): AUROC=0.762  inner_best=0.499  [33s] face_pca=105 total_d=6400
+    fold 4/9 (G5): AUROC=0.333  inner_best=0.486  [33s] face_pca=110 total_d=6400
+    fold 5/9 (G6): AUROC=0.455  inner_best=0.575  [32s] face_pca=94 total_d=6400
+    fold 6/9 (G7): AUROC=0.525  inner_best=0.478  [32s] face_pca=105 total_d=6400
+    fold 7/9 (G8): AUROC=0.292  inner_best=0.438  [33s] face_pca=107 total_d=6400
+    fold 8/9 (G9): AUROC=0.491  inner_best=0.586  [31s] face_pca=102 total_d=6400
+    fold 9/9 (G10): AUROC=0.611  inner_best=0.510  [33s] face_pca=109 total_d=6400
+  AUROC: 0.541±0.041  F1: 0.510
+  Per-group: G2=0.64  G3=0.61  G4=0.59  G5=0.71  G6=0.49  G7=0.45  G8=0.48  G9=0.39  G10=0.63
+
+[23/112] Confused | face_au (48d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.615  [0s]
+    fold 2/9 (G3): AUROC=0.439  inner_best=0.611  [1s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.607  [1s]
+    fold 4/9 (G5): AUROC=0.667  inner_best=0.540  [0s]
+    fold 5/9 (G6): AUROC=0.595  inner_best=0.564  [0s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.571  [0s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.561  [1s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.627  [0s]
+    fold 9/9 (G10): AUROC=0.267  inner_best=0.560  [0s]
+    fold 1/9 (G2): AUROC=0.464  inner_best=0.544  [1s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.593  [1s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.634  [1s]
+    fold 4/9 (G5): AUROC=0.292  inner_best=0.606  [1s]
+    fold 5/9 (G6): AUROC=0.636  inner_best=0.553  [1s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.619  [1s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.561  [1s]
+    fold 8/9 (G9): AUROC=0.520  inner_best=0.693  [1s]
+    fold 9/9 (G10): AUROC=0.633  inner_best=0.502  [1s]
+    fold 1/9 (G2): AUROC=0.550  inner_best=0.504  [1s]
+    fold 2/9 (G3): AUROC=0.341  inner_best=0.628  [1s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.569  [1s]
+    fold 4/9 (G5): AUROC=0.333  inner_best=0.582  [1s]
+    fold 5/9 (G6): AUROC=0.462  inner_best=0.485  [1s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.527  [1s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.602  [1s]
+    fold 8/9 (G9): AUROC=0.145  inner_best=0.612  [1s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.524  [1s]
+  AUROC: 0.483±0.045  F1: 0.542
+  Per-group: G2=0.50  G3=0.43  G4=0.47  G5=0.43  G6=0.56  G7=0.50  G8=0.50  G9=0.39  G10=0.63
+
+[24/112] Confused | face_au (48d) | XGBoost
+    fold 1/9 (G2): AUROC=0.659  inner_best=0.592  [9s]
+    fold 2/9 (G3): AUROC=0.591  inner_best=0.570  [9s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.505  [10s]
+    fold 4/9 (G5): AUROC=0.600  inner_best=0.521  [9s]
+    fold 5/9 (G6): AUROC=0.529  inner_best=0.562  [9s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.508  [11s]
+    fold 7/9 (G8): AUROC=0.525  inner_best=0.534  [10s]
+    fold 8/9 (G9): AUROC=0.314  inner_best=0.631  [10s]
+    fold 9/9 (G10): AUROC=0.400  inner_best=0.569  [10s]
+    fold 1/9 (G2): AUROC=0.643  inner_best=0.575  [9s]
+    fold 2/9 (G3): AUROC=0.477  inner_best=0.696  [9s]
+    fold 3/9 (G4): AUROC=0.815  inner_best=0.537  [9s]
+    fold 4/9 (G5): AUROC=0.375  inner_best=0.648  [9s]
+    fold 5/9 (G6): AUROC=0.606  inner_best=0.667  [9s]
+    fold 6/9 (G7): AUROC=0.679  inner_best=0.601  [8s]
+    fold 7/9 (G8): AUROC=0.792  inner_best=0.576  [9s]
+    fold 8/9 (G9): AUROC=0.080  inner_best=0.712  [10s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.530  [9s]
+    fold 1/9 (G2): AUROC=0.550  inner_best=0.532  [10s]
+    fold 2/9 (G3): AUROC=0.477  inner_best=0.569  [9s]
+    fold 3/9 (G4): AUROC=0.738  inner_best=0.493  [9s]
+    fold 4/9 (G5): AUROC=0.667  inner_best=0.515  [9s]
+    fold 5/9 (G6): AUROC=0.524  inner_best=0.540  [8s]
+    fold 6/9 (G7): AUROC=0.550  inner_best=0.587  [10s]
+    fold 7/9 (G8): AUROC=0.250  inner_best=0.595  [9s]
+    fold 8/9 (G9): AUROC=0.400  inner_best=0.609  [9s]
+    fold 9/9 (G10): AUROC=0.444  inner_best=0.540  [9s]
+  AUROC: 0.533±0.034  F1: 0.539
+  Per-group: G2=0.62  G3=0.52  G4=0.74  G5=0.55  G6=0.55  G7=0.58  G8=0.52  G9=0.26  G10=0.61
+
+[25/112] Confused | prosodic+transcript (856d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.705  inner_best=0.601  [11s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.515  [16s]
+    fold 3/9 (G4): AUROC=0.375  inner_best=0.569  [12s]
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.630  [12s]
+    fold 5/9 (G6): AUROC=0.636  inner_best=0.576  [11s]
+    fold 6/9 (G7): AUROC=0.613  inner_best=0.600  [12s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.562  [25s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.627  [11s]
+    fold 9/9 (G10): AUROC=0.133  inner_best=0.647  [12s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [13s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.581  [11s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.625  [12s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.497  [12s]
+    fold 5/9 (G6): AUROC=0.621  inner_best=0.470  [27s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.642  [12s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.581  [18s]
+    fold 8/9 (G9): AUROC=0.360  inner_best=0.624  [26s]
+    fold 9/9 (G10): AUROC=0.033  inner_best=0.520  [28s]
+    fold 1/9 (G2): AUROC=0.550  inner_best=0.536  [12s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.593  [11s]
+    fold 3/9 (G4): AUROC=0.238  inner_best=0.621  [19s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.537  [12s]
+    fold 5/9 (G6): AUROC=0.552  inner_best=0.531  [11s]
+    fold 6/9 (G7): AUROC=0.213  inner_best=0.589  [30s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.593  [18s]
+    fold 8/9 (G9): AUROC=0.436  inner_best=0.540  [11s]
+    fold 9/9 (G10): AUROC=0.167  inner_best=0.567  [12s]
+  AUROC: 0.446±0.021  F1: 0.521
+  Per-group: G2=0.58  G3=0.50  G4=0.37  G5=0.46  G6=0.60  G7=0.44  G8=0.47  G9=0.43  G10=0.11
+
+[26/112] Confused | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=0.523  inner_best=0.675  [10s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.586  [10s]
+    fold 3/9 (G4): AUROC=0.625  inner_best=0.585  [10s]
+    fold 4/9 (G5): AUROC=0.333  inner_best=0.658  [11s]
+    fold 5/9 (G6): AUROC=0.554  inner_best=0.566  [10s]
+    fold 6/9 (G7): AUROC=0.675  inner_best=0.678  [11s]
+    fold 7/9 (G8): AUROC=0.575  inner_best=0.626  [10s]
+    fold 8/9 (G9): AUROC=0.629  inner_best=0.653  [11s]
+    fold 9/9 (G10): AUROC=0.267  inner_best=0.693  [11s]
+    fold 1/9 (G2): AUROC=0.643  inner_best=0.478  [10s]
+    fold 2/9 (G3): AUROC=0.477  inner_best=0.426  [10s]
+    fold 3/9 (G4): AUROC=0.630  inner_best=0.474  [11s]
+    fold 4/9 (G5): AUROC=0.250  inner_best=0.525  [11s]
+    fold 5/9 (G6): AUROC=0.470  inner_best=0.505  [10s]
+    fold 6/9 (G7): AUROC=0.527  inner_best=0.440  [10s]
+    fold 7/9 (G8): AUROC=0.125  inner_best=0.565  [11s]
+    fold 8/9 (G9): AUROC=0.520  inner_best=0.468  [11s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.546  [11s]
+    fold 1/9 (G2): AUROC=0.450  inner_best=0.523  [11s]
+    fold 2/9 (G3): AUROC=0.295  inner_best=0.547  [11s]
+    fold 3/9 (G4): AUROC=0.429  inner_best=0.550  [11s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.473  [12s]
+    fold 5/9 (G6): AUROC=0.524  inner_best=0.474  [9s]
+    fold 6/9 (G7): AUROC=0.337  inner_best=0.541  [11s]
+    fold 7/9 (G8): AUROC=0.917  inner_best=0.464  [11s]
+    fold 8/9 (G9): AUROC=0.636  inner_best=0.571  [11s]
+    fold 9/9 (G10): AUROC=0.444  inner_best=0.570  [10s]
+  AUROC: 0.500±0.055  F1: 0.459
+  Per-group: G2=0.54  G3=0.48  G4=0.56  G5=0.33  G6=0.52  G7=0.51  G8=0.54  G9=0.59  G10=0.24
+
+[27/112] Confused | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.510  [27s] face_pca=103 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.532  [32s] face_pca=101 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.480  [27s] face_pca=108 total_d=7168
+    fold 4/9 (G5): AUROC=0.667  inner_best=0.480  [28s] face_pca=110 total_d=7168
+    fold 5/9 (G6): AUROC=0.364  inner_best=0.586  [26s] face_pca=96 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.571  [28s] face_pca=105 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.553  [26s] face_pca=105 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.607  [27s] face_pca=106 total_d=7168
+    fold 9/9 (G10): AUROC=0.133  inner_best=0.538  [29s] face_pca=110 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [26s] face_pca=107 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.553  [24s] face_pca=103 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.619  [24s] face_pca=103 total_d=7168
+    fold 4/9 (G5): AUROC=0.292  inner_best=0.554  [51s] face_pca=107 total_d=7168
+    fold 5/9 (G6): AUROC=0.515  inner_best=0.546  [52s] face_pca=101 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.622  [27s] face_pca=103 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.566  [25s] face_pca=107 total_d=7168
+    fold 8/9 (G9): AUROC=0.240  inner_best=0.528  [56s] face_pca=108 total_d=7168
+    fold 9/9 (G10): AUROC=0.433  inner_best=0.511  [56s] face_pca=105 total_d=7168
+    fold 1/9 (G2): AUROC=0.800  inner_best=0.514  [27s] face_pca=109 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.580  [25s] face_pca=103 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.538  [27s] face_pca=105 total_d=7168
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.494  [33s] face_pca=110 total_d=7168
+    fold 5/9 (G6): AUROC=0.357  inner_best=0.530  [41s] face_pca=94 total_d=7168
+    fold 6/9 (G7): AUROC=0.525  inner_best=0.423  [56s] face_pca=105 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.594  [26s] face_pca=107 total_d=7168
+    fold 8/9 (G9): AUROC=0.382  inner_best=0.608  [34s] face_pca=102 total_d=7168
+    fold 9/9 (G10): AUROC=0.278  inner_best=0.456  [27s] face_pca=109 total_d=7168
+  AUROC: 0.419±0.018  F1: 0.558
+  Per-group: G2=0.60  G3=0.50  G4=0.50  G5=0.45  G6=0.41  G7=0.51  G8=0.50  G9=0.37  G10=0.28
+
+[28/112] Confused | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.591  inner_best=0.633  [35s] face_pca=103 total_d=7168
+    fold 2/9 (G3): AUROC=0.727  inner_best=0.512  [33s] face_pca=101 total_d=7168
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.562  [34s] face_pca=108 total_d=7168
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.616  [36s] face_pca=110 total_d=7168
+    fold 5/9 (G6): AUROC=0.760  inner_best=0.539  [34s] face_pca=96 total_d=7168
+    fold 6/9 (G7): AUROC=0.575  inner_best=0.599  [34s] face_pca=105 total_d=7168
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.617  [35s] face_pca=105 total_d=7168
+    fold 8/9 (G9): AUROC=0.743  inner_best=0.608  [34s] face_pca=106 total_d=7168
+    fold 9/9 (G10): AUROC=0.200  inner_best=0.688  [35s] face_pca=110 total_d=7168
+    fold 1/9 (G2): AUROC=0.536  inner_best=0.506  [36s] face_pca=107 total_d=7168
+    fold 2/9 (G3): AUROC=0.432  inner_best=0.391  [35s] face_pca=103 total_d=7168
+    fold 3/9 (G4): AUROC=0.593  inner_best=0.497  [33s] face_pca=103 total_d=7168
+    fold 4/9 (G5): AUROC=0.333  inner_best=0.598  [35s] face_pca=107 total_d=7168
+    fold 5/9 (G6): AUROC=0.530  inner_best=0.509  [33s] face_pca=101 total_d=7168
+    fold 6/9 (G7): AUROC=0.375  inner_best=0.517  [33s] face_pca=103 total_d=7168
+    fold 7/9 (G8): AUROC=0.333  inner_best=0.523  [34s] face_pca=107 total_d=7168
+    fold 8/9 (G9): AUROC=0.480  inner_best=0.524  [36s] face_pca=108 total_d=7168
+    fold 9/9 (G10): AUROC=0.167  inner_best=0.488  [34s] face_pca=105 total_d=7168
+    fold 1/9 (G2): AUROC=0.800  inner_best=0.463  [34s] face_pca=109 total_d=7168
+    fold 2/9 (G3): AUROC=0.295  inner_best=0.527  [35s] face_pca=103 total_d=7168
+    fold 3/9 (G4): AUROC=0.452  inner_best=0.541  [36s] face_pca=105 total_d=7168
+    fold 4/9 (G5): AUROC=0.533  inner_best=0.492  [34s] face_pca=110 total_d=7168
+    fold 5/9 (G6): AUROC=0.455  inner_best=0.419  [35s] face_pca=94 total_d=7168
+    fold 6/9 (G7): AUROC=0.600  inner_best=0.421  [34s] face_pca=105 total_d=7168
+    fold 7/9 (G8): AUROC=0.375  inner_best=0.415  [34s] face_pca=107 total_d=7168
+    fold 8/9 (G9): AUROC=0.636  inner_best=0.485  [33s] face_pca=102 total_d=7168
+    fold 9/9 (G10): AUROC=0.111  inner_best=0.468  [36s] face_pca=109 total_d=7168
+  AUROC: 0.505±0.070  F1: 0.455
+  Per-group: G2=0.64  G3=0.48  G4=0.49  G5=0.42  G6=0.58  G7=0.52  G8=0.44  G9=0.62  G10=0.16
+
+[29/112] Confused | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.614  inner_best=0.611  [11s]
+    fold 2/9 (G3): AUROC=0.773  inner_best=0.589  [12s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.628  [12s]
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.697  [12s]
+    fold 5/9 (G6): AUROC=0.702  inner_best=0.566  [11s]
+    fold 6/9 (G7): AUROC=0.650  inner_best=0.614  [11s]
+    fold 7/9 (G8): AUROC=0.550  inner_best=0.613  [11s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.627  [11s]
+    fold 9/9 (G10): AUROC=0.133  inner_best=0.658  [13s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [12s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.574  [11s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.625  [11s]
+    fold 4/9 (G5): AUROC=0.375  inner_best=0.540  [13s]
+    fold 5/9 (G6): AUROC=0.379  inner_best=0.523  [40s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.640  [12s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.576  [17s]
+    fold 8/9 (G9): AUROC=0.520  inner_best=0.654  [34s]
+    fold 9/9 (G10): AUROC=0.033  inner_best=0.556  [20s]
+    fold 1/9 (G2): AUROC=0.800  inner_best=0.520  [11s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.593  [10s]
+    fold 3/9 (G4): AUROC=0.238  inner_best=0.621  [18s]
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.550  [11s]
+    fold 5/9 (G6): AUROC=0.538  inner_best=0.536  [10s]
+    fold 6/9 (G7): AUROC=0.325  inner_best=0.589  [27s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.594  [16s]
+    fold 8/9 (G9): AUROC=0.527  inner_best=0.522  [10s]
+    fold 9/9 (G10): AUROC=0.222  inner_best=0.569  [11s]
+  AUROC: 0.494±0.051  F1: 0.564
+  Per-group: G2=0.64  G3=0.59  G4=0.41  G5=0.41  G6=0.54  G7=0.49  G8=0.52  G9=0.52  G10=0.13
+
+[30/112] Confused | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=0.523  inner_best=0.697  [10s]
+    fold 2/9 (G3): AUROC=0.652  inner_best=0.563  [9s]
+    fold 3/9 (G4): AUROC=0.958  inner_best=0.585  [10s]
+    fold 4/9 (G5): AUROC=0.600  inner_best=0.697  [11s]
+    fold 5/9 (G6): AUROC=0.802  inner_best=0.575  [9s]
+    fold 6/9 (G7): AUROC=0.662  inner_best=0.634  [10s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.639  [10s]
+    fold 8/9 (G9): AUROC=0.914  inner_best=0.688  [10s]
+    fold 9/9 (G10): AUROC=0.267  inner_best=0.729  [10s]
+    fold 1/9 (G2): AUROC=0.714  inner_best=0.507  [10s]
+    fold 2/9 (G3): AUROC=0.659  inner_best=0.478  [9s]
+    fold 3/9 (G4): AUROC=0.759  inner_best=0.461  [10s]
+    fold 4/9 (G5): AUROC=0.417  inner_best=0.526  [10s]
+    fold 5/9 (G6): AUROC=0.439  inner_best=0.584  [9s]
+    fold 6/9 (G7): AUROC=0.518  inner_best=0.540  [10s]
+    fold 7/9 (G8): AUROC=0.583  inner_best=0.625  [10s]
+    fold 8/9 (G9): AUROC=0.240  inner_best=0.550  [10s]
+    fold 9/9 (G10): AUROC=0.167  inner_best=0.579  [10s]
+    fold 1/9 (G2): AUROC=0.400  inner_best=0.538  [10s]
+    fold 2/9 (G3): AUROC=0.227  inner_best=0.539  [11s]
+    fold 3/9 (G4): AUROC=0.476  inner_best=0.520  [10s]
+    fold 4/9 (G5): AUROC=0.600  inner_best=0.435  [10s]
+    fold 5/9 (G6): AUROC=0.510  inner_best=0.504  [9s]
+    fold 6/9 (G7): AUROC=0.463  inner_best=0.446  [10s]
+    fold 7/9 (G8): AUROC=0.250  inner_best=0.492  [10s]
+    fold 8/9 (G9): AUROC=0.400  inner_best=0.528  [10s]
+    fold 9/9 (G10): AUROC=0.222  inner_best=0.535  [10s]
+  AUROC: 0.508±0.080  F1: 0.458
+  Per-group: G2=0.55  G3=0.51  G4=0.73  G5=0.54  G6=0.58  G7=0.55  G8=0.44  G9=0.52  G10=0.22
+
+[31/112] Confused | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.510  [29s] face_pca=103 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.532  [35s] face_pca=101 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.470  [30s] face_pca=108 total_d=7304
+    fold 4/9 (G5): AUROC=0.667  inner_best=0.482  [30s] face_pca=110 total_d=7304
+    fold 5/9 (G6): AUROC=0.372  inner_best=0.587  [27s] face_pca=96 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.571  [30s] face_pca=105 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.553  [29s] face_pca=105 total_d=7304
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.607  [30s] face_pca=106 total_d=7304
+    fold 9/9 (G10): AUROC=0.600  inner_best=0.542  [39s] face_pca=110 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.523  [28s] face_pca=107 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.553  [26s] face_pca=103 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.619  [28s] face_pca=103 total_d=7304
+    fold 4/9 (G5): AUROC=0.292  inner_best=0.554  [57s] face_pca=107 total_d=7304
+    fold 5/9 (G6): AUROC=0.470  inner_best=0.545  [55s] face_pca=101 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.622  [26s] face_pca=103 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.566  [27s] face_pca=107 total_d=7304
+    fold 8/9 (G9): AUROC=0.320  inner_best=0.525  [60s] face_pca=108 total_d=7304
+    fold 9/9 (G10): AUROC=0.433  inner_best=0.511  [54s] face_pca=105 total_d=7304
+    fold 1/9 (G2): AUROC=0.800  inner_best=0.514  [29s] face_pca=109 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.580  [28s] face_pca=103 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.538  [31s] face_pca=105 total_d=7304
+    fold 4/9 (G5): AUROC=0.400  inner_best=0.494  [38s] face_pca=110 total_d=7304
+    fold 5/9 (G6): AUROC=0.357  inner_best=0.530  [43s] face_pca=94 total_d=7304
+    fold 6/9 (G7): AUROC=0.525  inner_best=0.424  [62s] face_pca=105 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.589  [28s] face_pca=107 total_d=7304
+    fold 8/9 (G9): AUROC=0.382  inner_best=0.608  [38s] face_pca=102 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.446  [43s] face_pca=109 total_d=7304
+  AUROC: 0.435±0.021  F1: 0.571
+  Per-group: G2=0.60  G3=0.50  G4=0.50  G5=0.45  G6=0.40  G7=0.51  G8=0.50  G9=0.40  G10=0.51
+
+[32/112] Confused | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.523  inner_best=0.662  [35s] face_pca=103 total_d=7304
+    fold 2/9 (G3): AUROC=0.576  inner_best=0.550  [36s] face_pca=101 total_d=7304
+    fold 3/9 (G4): AUROC=0.375  inner_best=0.593  [36s] face_pca=108 total_d=7304
+    fold 4/9 (G5): AUROC=0.533  inner_best=0.626  [35s] face_pca=110 total_d=7304
+    fold 5/9 (G6): AUROC=0.496  inner_best=0.534  [33s] face_pca=96 total_d=7304
+    fold 6/9 (G7): AUROC=0.650  inner_best=0.615  [35s] face_pca=105 total_d=7304
+    fold 7/9 (G8): AUROC=0.375  inner_best=0.642  [36s] face_pca=105 total_d=7304
+    fold 8/9 (G9): AUROC=0.743  inner_best=0.643  [36s] face_pca=106 total_d=7304
+    fold 9/9 (G10): AUROC=0.200  inner_best=0.648  [35s] face_pca=110 total_d=7304
+    fold 1/9 (G2): AUROC=0.571  inner_best=0.471  [35s] face_pca=107 total_d=7304
+    fold 2/9 (G3): AUROC=0.545  inner_best=0.391  [34s] face_pca=103 total_d=7304
+    fold 3/9 (G4): AUROC=0.648  inner_best=0.469  [34s] face_pca=103 total_d=7304
+    fold 4/9 (G5): AUROC=0.375  inner_best=0.549  [34s] face_pca=107 total_d=7304
+    fold 5/9 (G6): AUROC=0.561  inner_best=0.581  [33s] face_pca=101 total_d=7304
+    fold 6/9 (G7): AUROC=0.554  inner_best=0.476  [35s] face_pca=103 total_d=7304
+    fold 7/9 (G8): AUROC=0.583  inner_best=0.457  [34s] face_pca=107 total_d=7304
+    fold 8/9 (G9): AUROC=0.320  inner_best=0.501  [34s] face_pca=108 total_d=7304
+    fold 9/9 (G10): AUROC=0.133  inner_best=0.494  [34s] face_pca=105 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.513  [37s] face_pca=109 total_d=7304
+    fold 2/9 (G3): AUROC=0.364  inner_best=0.523  [34s] face_pca=103 total_d=7304
+    fold 3/9 (G4): AUROC=0.429  inner_best=0.550  [34s] face_pca=105 total_d=7304
+    fold 4/9 (G5): AUROC=0.467  inner_best=0.468  [36s] face_pca=110 total_d=7304
+    fold 5/9 (G6): AUROC=0.510  inner_best=0.509  [32s] face_pca=94 total_d=7304
+    fold 6/9 (G7): AUROC=0.650  inner_best=0.513  [35s] face_pca=105 total_d=7304
+    fold 7/9 (G8): AUROC=0.208  inner_best=0.446  [35s] face_pca=107 total_d=7304
+    fold 8/9 (G9): AUROC=0.636  inner_best=0.554  [35s] face_pca=102 total_d=7304
+    fold 9/9 (G10): AUROC=0.222  inner_best=0.469  [34s] face_pca=109 total_d=7304
+  AUROC: 0.491±0.047  F1: 0.444
+  Per-group: G2=0.53  G3=0.49  G4=0.48  G5=0.46  G6=0.52  G7=0.62  G8=0.39  G9=0.57  G10=0.19
+
+────────────────────────────────────────────────────────────
+State: Curious (n=54)
+────────────────────────────────────────────────────────────
+
+[33/112] Curious | prosodic (88d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.519  inner_best=0.674  [1s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.616  [1s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.568  [1s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.580  [1s]
+    fold 5/9 (G6): AUROC=0.435  inner_best=0.640  [2s]
+    fold 6/9 (G7): AUROC=0.396  inner_best=0.591  [2s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.590  [1s]
+    fold 8/9 (G9): AUROC=0.578  inner_best=0.603  [1s]
+    fold 9/9 (G10): AUROC=0.188  inner_best=0.668  [1s]
+    fold 1/9 (G2): AUROC=0.528  inner_best=0.645  [2s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.599  [2s]
+    fold 3/9 (G4): AUROC=0.420  inner_best=0.597  [1s]
+    fold 4/9 (G5): AUROC=0.312  inner_best=0.620  [1s]
+    fold 5/9 (G6): AUROC=0.289  inner_best=0.618  [2s]
+    fold 6/9 (G7): AUROC=0.667  inner_best=0.609  [1s]
+    fold 7/9 (G8): AUROC=0.767  inner_best=0.597  [2s]
+    fold 8/9 (G9): AUROC=0.208  inner_best=0.605  [1s]
+    fold 9/9 (G10): AUROC=0.232  inner_best=0.632  [1s]
+    fold 1/9 (G2): AUROC=0.708  inner_best=0.598  [1s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.592  [4s]
+    fold 3/9 (G4): AUROC=0.620  inner_best=0.550  [4s]
+    fold 4/9 (G5): AUROC=0.571  inner_best=0.619  [1s]
+    fold 5/9 (G6): AUROC=0.639  inner_best=0.633  [1s]
+    fold 6/9 (G7): AUROC=0.675  inner_best=0.599  [4s]
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.623  [3s]
+    fold 8/9 (G9): AUROC=0.656  inner_best=0.602  [3s]
+    fold 9/9 (G10): AUROC=0.225  inner_best=0.648  [4s]
+  AUROC: 0.582±0.014  F1: 0.534
+  Per-group: G2=0.58  G3=0.65  G4=0.51  G5=0.48  G6=0.45  G7=0.58  G8=0.59  G9=0.48  G10=0.21
+
+[34/112] Curious | prosodic (88d) | XGBoost
+    fold 1/9 (G2): AUROC=0.722  inner_best=0.672  [8s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.627  [9s]
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.669  [10s]
+    fold 4/9 (G5): AUROC=0.188  inner_best=0.691  [10s]
+    fold 5/9 (G6): AUROC=0.898  inner_best=0.728  [9s]
+    fold 6/9 (G7): AUROC=0.521  inner_best=0.684  [9s]
+    fold 7/9 (G8): AUROC=0.480  inner_best=0.709  [9s]
+    fold 8/9 (G9): AUROC=0.641  inner_best=0.707  [10s]
+    fold 9/9 (G10): AUROC=0.562  inner_best=0.696  [9s]
+    fold 1/9 (G2): AUROC=0.556  inner_best=0.760  [9s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.737  [9s]
+    fold 3/9 (G4): AUROC=0.654  inner_best=0.759  [9s]
+    fold 4/9 (G5): AUROC=0.438  inner_best=0.700  [9s]
+    fold 5/9 (G6): AUROC=0.489  inner_best=0.724  [9s]
+    fold 6/9 (G7): AUROC=0.625  inner_best=0.730  [9s]
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.722  [9s]
+    fold 8/9 (G9): AUROC=0.521  inner_best=0.738  [9s]
+    fold 9/9 (G10): AUROC=0.768  inner_best=0.732  [9s]
+    fold 1/9 (G2): AUROC=0.833  inner_best=0.545  [9s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.604  [9s]
+    fold 3/9 (G4): AUROC=0.602  inner_best=0.487  [9s]
+    fold 4/9 (G5): AUROC=0.321  inner_best=0.620  [9s]
+    fold 5/9 (G6): AUROC=0.569  inner_best=0.517  [9s]
+    fold 6/9 (G7): AUROC=0.425  inner_best=0.526  [9s]
+    fold 7/9 (G8): AUROC=0.733  inner_best=0.573  [9s]
+    fold 8/9 (G9): AUROC=0.456  inner_best=0.618  [10s]
+    fold 9/9 (G10): AUROC=0.725  inner_best=0.512  [9s]
+  AUROC: 0.610±0.100  F1: 0.616
+  Per-group: G2=0.70  G3=0.72  G4=0.60  G5=0.32  G6=0.65  G7=0.52  G8=0.74  G9=0.54  G10=0.69
+
+[35/112] Curious | transcript (768d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.546  inner_best=0.594  [13s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.588  [14s]
+    fold 3/9 (G4): AUROC=0.467  inner_best=0.631  [34s]
+    fold 4/9 (G5): AUROC=0.625  inner_best=0.629  [12s]
+    fold 5/9 (G6): AUROC=0.463  inner_best=0.683  [8s]
+    fold 6/9 (G7): AUROC=0.688  inner_best=0.612  [14s]
+    fold 7/9 (G8): AUROC=0.040  inner_best=0.708  [21s]
+    fold 8/9 (G9): AUROC=0.609  inner_best=0.650  [19s]
+    fold 9/9 (G10): AUROC=0.562  inner_best=0.630  [29s]
+    fold 1/9 (G2): AUROC=0.722  inner_best=0.599  [9s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.629  [25s]
+    fold 3/9 (G4): AUROC=0.642  inner_best=0.622  [21s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.652  [17s]
+    fold 5/9 (G6): AUROC=0.756  inner_best=0.659  [24s]
+    fold 6/9 (G7): AUROC=0.458  inner_best=0.662  [24s]
+    fold 7/9 (G8): AUROC=0.467  inner_best=0.625  [20s]
+    fold 8/9 (G9): AUROC=0.646  inner_best=0.663  [17s]
+    fold 9/9 (G10): AUROC=0.768  inner_best=0.581  [12s]
+    fold 1/9 (G2): AUROC=0.750  inner_best=0.649  [23s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.639  [15s]
+    fold 3/9 (G4): AUROC=0.769  inner_best=0.625  [9s]
+    fold 4/9 (G5): AUROC=0.589  inner_best=0.668  [9s]
+    fold 5/9 (G6): AUROC=0.750  inner_best=0.615  [11s]
+    fold 6/9 (G7): AUROC=0.425  inner_best=0.699  [10s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.681  [15s]
+    fold 8/9 (G9): AUROC=0.644  inner_best=0.688  [17s]
+    fold 9/9 (G10): AUROC=0.675  inner_best=0.659  [14s]
+  AUROC: 0.597±0.034  F1: 0.553
+  Per-group: G2=0.67  G3=0.62  G4=0.63  G5=0.59  G6=0.66  G7=0.52  G8=0.30  G9=0.63  G10=0.67
+
+[36/112] Curious | transcript (768d) | XGBoost
+    fold 1/9 (G2): AUROC=0.657  inner_best=0.604  [9s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.607  [9s]
+    fold 3/9 (G4): AUROC=0.822  inner_best=0.599  [9s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.658  [10s]
+    fold 5/9 (G6): AUROC=0.537  inner_best=0.700  [9s]
+    fold 6/9 (G7): AUROC=0.521  inner_best=0.627  [9s]
+    fold 7/9 (G8): AUROC=0.800  inner_best=0.649  [10s]
+    fold 8/9 (G9): AUROC=0.641  inner_best=0.683  [9s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.641  [10s]
+    fold 1/9 (G2): AUROC=0.528  inner_best=0.599  [9s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.711  [9s]
+    fold 3/9 (G4): AUROC=0.704  inner_best=0.631  [9s]
+    fold 4/9 (G5): AUROC=0.406  inner_best=0.670  [9s]
+    fold 5/9 (G6): AUROC=0.622  inner_best=0.558  [9s]
+    fold 6/9 (G7): AUROC=0.417  inner_best=0.628  [9s]
+    fold 7/9 (G8): AUROC=0.333  inner_best=0.686  [10s]
+    fold 8/9 (G9): AUROC=0.562  inner_best=0.707  [9s]
+    fold 9/9 (G10): AUROC=0.875  inner_best=0.619  [9s]
+    fold 1/9 (G2): AUROC=0.875  inner_best=0.609  [10s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.621  [10s]
+    fold 3/9 (G4): AUROC=0.731  inner_best=0.614  [9s]
+    fold 4/9 (G5): AUROC=0.482  inner_best=0.708  [9s]
+    fold 5/9 (G6): AUROC=0.611  inner_best=0.558  [9s]
+    fold 6/9 (G7): AUROC=0.275  inner_best=0.669  [9s]
+    fold 7/9 (G8): AUROC=0.333  inner_best=0.613  [10s]
+    fold 8/9 (G9): AUROC=0.531  inner_best=0.763  [9s]
+    fold 9/9 (G10): AUROC=0.225  inner_best=0.626  [9s]
+  AUROC: 0.585±0.028  F1: 0.567
+  Per-group: G2=0.69  G3=0.83  G4=0.75  G5=0.48  G6=0.59  G7=0.40  G8=0.49  G9=0.58  G10=0.70
+
+[37/112] Curious | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.621  [14s] face_pca=93 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.496  [15s] face_pca=99 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.568  [14s] face_pca=94 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.481  [14s] face_pca=99 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.464  [13s] face_pca=87 total_d=6400
+    fold 6/9 (G7): AUROC=0.083  inner_best=0.502  [16s] face_pca=98 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.469  [15s] face_pca=98 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.554  [14s] face_pca=96 total_d=6400
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.530  [15s] face_pca=100 total_d=6400
+    fold 1/9 (G2): AUROC=0.556  inner_best=0.539  [16s] face_pca=96 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.479  [19s] face_pca=99 total_d=6400
+    fold 3/9 (G4): AUROC=0.568  inner_best=0.505  [19s] face_pca=90 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.573  [19s] face_pca=96 total_d=6400
+    fold 5/9 (G6): AUROC=0.689  inner_best=0.556  [20s] face_pca=94 total_d=6400
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.587  [18s] face_pca=98 total_d=6400
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.574  [15s] face_pca=97 total_d=6400
+    fold 8/9 (G9): AUROC=0.208  inner_best=0.566  [15s] face_pca=97 total_d=6400
+    fold 9/9 (G10): AUROC=0.464  inner_best=0.549  [15s] face_pca=97 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.510  [14s] face_pca=98 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.512  [15s] face_pca=101 total_d=6400
+    fold 3/9 (G4): AUROC=0.704  inner_best=0.468  [15s] face_pca=93 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.469  [14s] face_pca=93 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.482  [14s] face_pca=91 total_d=6400
+    fold 6/9 (G7): AUROC=0.000  inner_best=0.542  [15s] face_pca=99 total_d=6400
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.599  [16s] face_pca=100 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.571  [13s] face_pca=90 total_d=6400
+    fold 9/9 (G10): AUROC=0.450  inner_best=0.555  [15s] face_pca=99 total_d=6400
+  AUROC: 0.416±0.058  F1: 0.433
+  Per-group: G2=0.52  G3=0.50  G4=0.59  G5=0.50  G6=0.56  G7=0.19  G8=0.34  G9=0.40  G10=0.47
+
+[38/112] Curious | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.444  inner_best=0.486  [31s] face_pca=93 total_d=6400
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.503  [31s] face_pca=99 total_d=6400
+    fold 3/9 (G4): AUROC=0.689  inner_best=0.539  [32s] face_pca=94 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.496  [33s] face_pca=99 total_d=6400
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.495  [30s] face_pca=87 total_d=6400
+    fold 6/9 (G7): AUROC=0.458  inner_best=0.528  [32s] face_pca=98 total_d=6400
+    fold 7/9 (G8): AUROC=0.280  inner_best=0.511  [31s] face_pca=98 total_d=6400
+    fold 8/9 (G9): AUROC=0.438  inner_best=0.477  [31s] face_pca=96 total_d=6400
+    fold 9/9 (G10): AUROC=0.625  inner_best=0.525  [33s] face_pca=100 total_d=6400
+    fold 1/9 (G2): AUROC=0.639  inner_best=0.596  [31s] face_pca=96 total_d=6400
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.416  [32s] face_pca=99 total_d=6400
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.572  [32s] face_pca=90 total_d=6400
+    fold 4/9 (G5): AUROC=0.375  inner_best=0.512  [32s] face_pca=96 total_d=6400
+    fold 5/9 (G6): AUROC=0.689  inner_best=0.570  [31s] face_pca=94 total_d=6400
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.565  [31s] face_pca=98 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.599  [32s] face_pca=97 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.505  [32s] face_pca=97 total_d=6400
+    fold 9/9 (G10): AUROC=0.286  inner_best=0.448  [31s] face_pca=97 total_d=6400
+    fold 1/9 (G2): AUROC=0.292  inner_best=0.484  [32s] face_pca=98 total_d=6400
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.482  [33s] face_pca=101 total_d=6400
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.442  [30s] face_pca=93 total_d=6400
+    fold 4/9 (G5): AUROC=0.589  inner_best=0.370  [30s] face_pca=93 total_d=6400
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.449  [30s] face_pca=91 total_d=6400
+    fold 6/9 (G7): AUROC=0.700  inner_best=0.527  [31s] face_pca=99 total_d=6400
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.528  [31s] face_pca=100 total_d=6400
+    fold 8/9 (G9): AUROC=0.525  inner_best=0.464  [30s] face_pca=90 total_d=6400
+    fold 9/9 (G10): AUROC=0.150  inner_best=0.478  [32s] face_pca=99 total_d=6400
+  AUROC: 0.484±0.025  F1: 0.527
+  Per-group: G2=0.46  G3=0.56  G4=0.67  G5=0.49  G6=0.65  G7=0.47  G8=0.39  G9=0.49  G10=0.35
+
+[39/112] Curious | face_au (48d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.623  [1s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.589  [2s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [1s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.559  [2s]
+    fold 5/9 (G6): AUROC=0.454  inner_best=0.622  [1s]
+    fold 6/9 (G7): AUROC=0.958  inner_best=0.593  [1s]
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.545  [1s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.562  [0s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.645  [2s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.602  [1s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.493  [1s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.531  [0s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.592  [1s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.597  [2s]
+    fold 6/9 (G7): AUROC=0.125  inner_best=0.589  [1s]
+    fold 7/9 (G8): AUROC=0.233  inner_best=0.452  [1s]
+    fold 8/9 (G9): AUROC=0.417  inner_best=0.500  [0s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.463  [1s]
+    fold 1/9 (G2): AUROC=0.583  inner_best=0.605  [1s]
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.572  [1s]
+    fold 3/9 (G4): AUROC=0.741  inner_best=0.535  [1s]
+    fold 4/9 (G5): AUROC=0.661  inner_best=0.593  [1s]
+    fold 5/9 (G6): AUROC=0.389  inner_best=0.620  [1s]
+    fold 6/9 (G7): AUROC=0.600  inner_best=0.577  [1s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.602  [1s]
+    fold 8/9 (G9): AUROC=0.562  inner_best=0.587  [1s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.507  [1s]
+  AUROC: 0.492±0.119  F1: 0.520
+  Per-group: G2=0.53  G3=0.69  G4=0.58  G5=0.39  G6=0.45  G7=0.56  G8=0.41  G9=0.49  G10=0.67
+
+[40/112] Curious | face_au (48d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.588  [10s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.584  [9s]
+    fold 3/9 (G4): AUROC=0.533  inner_best=0.611  [8s]
+    fold 4/9 (G5): AUROC=0.125  inner_best=0.667  [9s]
+    fold 5/9 (G6): AUROC=0.611  inner_best=0.590  [8s]
+    fold 6/9 (G7): AUROC=0.875  inner_best=0.605  [9s]
+    fold 7/9 (G8): AUROC=0.560  inner_best=0.629  [9s]
+    fold 8/9 (G9): AUROC=0.938  inner_best=0.633  [9s]
+    fold 9/9 (G10): AUROC=0.875  inner_best=0.592  [9s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.411  [9s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.452  [9s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.493  [9s]
+    fold 4/9 (G5): AUROC=0.219  inner_best=0.467  [9s]
+    fold 5/9 (G6): AUROC=0.489  inner_best=0.485  [9s]
+    fold 6/9 (G7): AUROC=0.542  inner_best=0.484  [9s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.455  [9s]
+    fold 8/9 (G9): AUROC=0.417  inner_best=0.507  [9s]
+    fold 9/9 (G10): AUROC=0.464  inner_best=0.505  [9s]
+    fold 1/9 (G2): AUROC=0.625  inner_best=0.629  [8s]
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.601  [10s]
+    fold 3/9 (G4): AUROC=0.389  inner_best=0.678  [9s]
+    fold 4/9 (G5): AUROC=0.661  inner_best=0.570  [10s]
+    fold 5/9 (G6): AUROC=0.653  inner_best=0.616  [8s]
+    fold 6/9 (G7): AUROC=0.650  inner_best=0.606  [10s]
+    fold 7/9 (G8): AUROC=0.467  inner_best=0.602  [10s]
+    fold 8/9 (G9): AUROC=0.475  inner_best=0.654  [9s]
+    fold 9/9 (G10): AUROC=0.800  inner_best=0.602  [10s]
+  AUROC: 0.526±0.102  F1: 0.520
+  Per-group: G2=0.60  G3=0.69  G4=0.46  G5=0.33  G6=0.58  G7=0.69  G8=0.48  G9=0.61  G10=0.71
+
+[41/112] Curious | prosodic+transcript (856d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.569  [13s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.591  [16s]
+    fold 3/9 (G4): AUROC=0.400  inner_best=0.603  [38s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.676  [11s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.696  [9s]
+    fold 6/9 (G7): AUROC=0.812  inner_best=0.617  [10s]
+    fold 7/9 (G8): AUROC=0.040  inner_best=0.690  [23s]
+    fold 8/9 (G9): AUROC=0.484  inner_best=0.648  [10s]
+    fold 9/9 (G10): AUROC=0.562  inner_best=0.656  [33s]
+    fold 1/9 (G2): AUROC=0.722  inner_best=0.660  [19s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.648  [20s]
+    fold 3/9 (G4): AUROC=0.630  inner_best=0.678  [25s]
+    fold 4/9 (G5): AUROC=0.625  inner_best=0.694  [31s]
+    fold 5/9 (G6): AUROC=0.644  inner_best=0.661  [26s]
+    fold 6/9 (G7): AUROC=0.542  inner_best=0.683  [27s]
+    fold 7/9 (G8): AUROC=0.633  inner_best=0.668  [25s]
+    fold 8/9 (G9): AUROC=0.521  inner_best=0.673  [28s]
+    fold 9/9 (G10): AUROC=0.714  inner_best=0.648  [19s]
+    fold 1/9 (G2): AUROC=0.750  inner_best=0.649  [20s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.639  [17s]
+    fold 3/9 (G4): AUROC=0.787  inner_best=0.613  [10s]
+    fold 4/9 (G5): AUROC=0.607  inner_best=0.676  [10s]
+    fold 5/9 (G6): AUROC=0.764  inner_best=0.625  [15s]
+    fold 6/9 (G7): AUROC=0.375  inner_best=0.701  [11s]
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.701  [11s]
+    fold 8/9 (G9): AUROC=0.644  inner_best=0.673  [19s]
+    fold 9/9 (G10): AUROC=0.525  inner_best=0.653  [16s]
+  AUROC: 0.596±0.037  F1: 0.544
+  Per-group: G2=0.71  G3=0.71  G4=0.61  G5=0.60  G6=0.64  G7=0.58  G8=0.40  G9=0.55  G10=0.60
+
+[42/112] Curious | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=0.694  inner_best=0.640  [9s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.607  [11s]
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.572  [10s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.701  [10s]
+    fold 5/9 (G6): AUROC=0.602  inner_best=0.665  [9s]
+    fold 6/9 (G7): AUROC=0.521  inner_best=0.610  [10s]
+    fold 7/9 (G8): AUROC=0.720  inner_best=0.675  [10s]
+    fold 8/9 (G9): AUROC=0.484  inner_best=0.680  [9s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.644  [10s]
+    fold 1/9 (G2): AUROC=0.722  inner_best=0.690  [11s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.733  [10s]
+    fold 3/9 (G4): AUROC=0.654  inner_best=0.657  [9s]
+    fold 4/9 (G5): AUROC=0.469  inner_best=0.686  [9s]
+    fold 5/9 (G6): AUROC=0.622  inner_best=0.599  [10s]
+    fold 6/9 (G7): AUROC=0.583  inner_best=0.637  [10s]
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.683  [10s]
+    fold 8/9 (G9): AUROC=0.604  inner_best=0.692  [10s]
+    fold 9/9 (G10): AUROC=0.804  inner_best=0.621  [9s]
+    fold 1/9 (G2): AUROC=0.542  inner_best=0.591  [10s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.596  [11s]
+    fold 3/9 (G4): AUROC=0.731  inner_best=0.597  [11s]
+    fold 4/9 (G5): AUROC=0.589  inner_best=0.683  [10s]
+    fold 5/9 (G6): AUROC=0.694  inner_best=0.590  [10s]
+    fold 6/9 (G7): AUROC=0.325  inner_best=0.638  [10s]
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.634  [11s]
+    fold 8/9 (G9): AUROC=0.544  inner_best=0.750  [10s]
+    fold 9/9 (G10): AUROC=0.525  inner_best=0.627  [10s]
+  AUROC: 0.615±0.021  F1: 0.585
+  Per-group: G2=0.65  G3=0.83  G4=0.72  G5=0.54  G6=0.64  G7=0.48  G8=0.62  G9=0.54  G10=0.61
+
+[43/112] Curious | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.621  [24s] face_pca=93 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.496  [26s] face_pca=99 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.568  [26s] face_pca=94 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.481  [25s] face_pca=99 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.464  [22s] face_pca=87 total_d=7168
+    fold 6/9 (G7): AUROC=0.083  inner_best=0.502  [26s] face_pca=98 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.469  [25s] face_pca=98 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.554  [26s] face_pca=96 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.530  [26s] face_pca=100 total_d=7168
+    fold 1/9 (G2): AUROC=0.556  inner_best=0.539  [34s] face_pca=96 total_d=7168
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.510  [24s] face_pca=99 total_d=7168
+    fold 3/9 (G4): AUROC=0.642  inner_best=0.515  [24s] face_pca=90 total_d=7168
+    fold 4/9 (G5): AUROC=0.469  inner_best=0.553  [24s] face_pca=96 total_d=7168
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.582  [24s] face_pca=94 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.587  [25s] face_pca=98 total_d=7168
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.574  [45s] face_pca=97 total_d=7168
+    fold 8/9 (G9): AUROC=0.417  inner_best=0.598  [28s] face_pca=97 total_d=7168
+    fold 9/9 (G10): AUROC=0.464  inner_best=0.549  [35s] face_pca=97 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.527  [27s] face_pca=98 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.512  [25s] face_pca=101 total_d=7168
+    fold 3/9 (G4): AUROC=0.704  inner_best=0.468  [31s] face_pca=93 total_d=7168
+    fold 4/9 (G5): AUROC=0.554  inner_best=0.494  [23s] face_pca=93 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.482  [22s] face_pca=91 total_d=7168
+    fold 6/9 (G7): AUROC=0.050  inner_best=0.573  [27s] face_pca=99 total_d=7168
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.599  [41s] face_pca=100 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.571  [23s] face_pca=90 total_d=7168
+    fold 9/9 (G10): AUROC=0.450  inner_best=0.555  [30s] face_pca=99 total_d=7168
+  AUROC: 0.436±0.074  F1: 0.431
+  Per-group: G2=0.52  G3=0.62  G4=0.62  G5=0.51  G6=0.56  G7=0.21  G8=0.34  G9=0.47  G10=0.47
+
+[44/112] Curious | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.611  inner_best=0.642  [32s] face_pca=93 total_d=7168
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.606  [33s] face_pca=99 total_d=7168
+    fold 3/9 (G4): AUROC=0.800  inner_best=0.576  [32s] face_pca=94 total_d=7168
+    fold 4/9 (G5): AUROC=0.250  inner_best=0.669  [33s] face_pca=99 total_d=7168
+    fold 5/9 (G6): AUROC=0.593  inner_best=0.630  [31s] face_pca=87 total_d=7168
+    fold 6/9 (G7): AUROC=0.333  inner_best=0.642  [33s] face_pca=98 total_d=7168
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.652  [33s] face_pca=98 total_d=7168
+    fold 8/9 (G9): AUROC=0.531  inner_best=0.666  [32s] face_pca=96 total_d=7168
+    fold 9/9 (G10): AUROC=0.750  inner_best=0.652  [35s] face_pca=100 total_d=7168
+    fold 1/9 (G2): AUROC=0.528  inner_best=0.596  [35s] face_pca=96 total_d=7168
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.635  [34s] face_pca=99 total_d=7168
+    fold 3/9 (G4): AUROC=0.704  inner_best=0.607  [32s] face_pca=90 total_d=7168
+    fold 4/9 (G5): AUROC=0.469  inner_best=0.616  [32s] face_pca=96 total_d=7168
+    fold 5/9 (G6): AUROC=0.578  inner_best=0.563  [31s] face_pca=94 total_d=7168
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.651  [32s] face_pca=98 total_d=7168
+    fold 7/9 (G8): AUROC=0.467  inner_best=0.707  [32s] face_pca=97 total_d=7168
+    fold 8/9 (G9): AUROC=0.625  inner_best=0.647  [32s] face_pca=97 total_d=7168
+    fold 9/9 (G10): AUROC=0.857  inner_best=0.581  [32s] face_pca=97 total_d=7168
+    fold 1/9 (G2): AUROC=0.917  inner_best=0.634  [33s] face_pca=98 total_d=7168
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.581  [33s] face_pca=101 total_d=7168
+    fold 3/9 (G4): AUROC=0.685  inner_best=0.529  [34s] face_pca=93 total_d=7168
+    fold 4/9 (G5): AUROC=0.482  inner_best=0.636  [33s] face_pca=93 total_d=7168
+    fold 5/9 (G6): AUROC=0.875  inner_best=0.537  [32s] face_pca=91 total_d=7168
+    fold 6/9 (G7): AUROC=0.450  inner_best=0.642  [33s] face_pca=99 total_d=7168
+    fold 7/9 (G8): AUROC=0.600  inner_best=0.630  [35s] face_pca=100 total_d=7168
+    fold 8/9 (G9): AUROC=0.463  inner_best=0.728  [31s] face_pca=90 total_d=7168
+    fold 9/9 (G10): AUROC=0.750  inner_best=0.587  [33s] face_pca=99 total_d=7168
+  AUROC: 0.564±0.032  F1: 0.547
+  Per-group: G2=0.69  G3=0.83  G4=0.73  G5=0.40  G6=0.68  G7=0.34  G8=0.56  G9=0.54  G10=0.79
+
+[45/112] Curious | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.623  [21s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.599  [24s]
+    fold 3/9 (G4): AUROC=0.289  inner_best=0.600  [9s]
+    fold 4/9 (G5): AUROC=0.625  inner_best=0.650  [18s]
+    fold 5/9 (G6): AUROC=0.481  inner_best=0.673  [9s]
+    fold 6/9 (G7): AUROC=0.667  inner_best=0.610  [15s]
+    fold 7/9 (G8): AUROC=0.040  inner_best=0.708  [21s]
+    fold 8/9 (G9): AUROC=0.625  inner_best=0.648  [12s]
+    fold 9/9 (G10): AUROC=0.562  inner_best=0.634  [34s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.602  [31s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.635  [19s]
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.665  [32s]
+    fold 4/9 (G5): AUROC=0.656  inner_best=0.656  [19s]
+    fold 5/9 (G6): AUROC=0.800  inner_best=0.650  [26s]
+    fold 6/9 (G7): AUROC=0.458  inner_best=0.660  [22s]
+    fold 7/9 (G8): AUROC=0.467  inner_best=0.625  [22s]
+    fold 8/9 (G9): AUROC=0.458  inner_best=0.663  [14s]
+    fold 9/9 (G10): AUROC=0.893  inner_best=0.574  [25s]
+    fold 1/9 (G2): AUROC=0.542  inner_best=0.656  [38s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.639  [16s]
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.615  [9s]
+    fold 4/9 (G5): AUROC=0.643  inner_best=0.676  [10s]
+    fold 5/9 (G6): AUROC=0.694  inner_best=0.637  [9s]
+    fold 6/9 (G7): AUROC=0.450  inner_best=0.707  [10s]
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.678  [16s]
+    fold 8/9 (G9): AUROC=0.612  inner_best=0.675  [18s]
+    fold 9/9 (G10): AUROC=0.650  inner_best=0.650  [15s]
+  AUROC: 0.557±0.039  F1: 0.533
+  Per-group: G2=0.51  G3=0.62  G4=0.54  G5=0.64  G6=0.66  G7=0.53  G8=0.30  G9=0.57  G10=0.70
+
+[46/112] Curious | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=0.657  inner_best=0.609  [9s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.677  [10s]
+    fold 3/9 (G4): AUROC=0.844  inner_best=0.603  [10s]
+    fold 4/9 (G5): AUROC=0.750  inner_best=0.706  [10s]
+    fold 5/9 (G6): AUROC=0.639  inner_best=0.728  [9s]
+    fold 6/9 (G7): AUROC=0.667  inner_best=0.646  [10s]
+    fold 7/9 (G8): AUROC=0.720  inner_best=0.678  [11s]
+    fold 8/9 (G9): AUROC=0.562  inner_best=0.667  [9s]
+    fold 9/9 (G10): AUROC=0.938  inner_best=0.662  [10s]
+    fold 1/9 (G2): AUROC=0.556  inner_best=0.626  [10s]
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.613  [11s]
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.645  [9s]
+    fold 4/9 (G5): AUROC=0.562  inner_best=0.652  [10s]
+    fold 5/9 (G6): AUROC=0.933  inner_best=0.585  [10s]
+    fold 6/9 (G7): AUROC=0.417  inner_best=0.624  [10s]
+    fold 7/9 (G8): AUROC=0.200  inner_best=0.639  [10s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.702  [10s]
+    fold 9/9 (G10): AUROC=0.893  inner_best=0.556  [10s]
+    fold 1/9 (G2): AUROC=0.875  inner_best=0.619  [10s]
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.641  [11s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.639  [11s]
+    fold 4/9 (G5): AUROC=0.607  inner_best=0.697  [10s]
+    fold 5/9 (G6): AUROC=0.708  inner_best=0.568  [10s]
+    fold 6/9 (G7): AUROC=0.550  inner_best=0.667  [10s]
+    fold 7/9 (G8): AUROC=0.333  inner_best=0.665  [10s]
+    fold 8/9 (G9): AUROC=0.438  inner_best=0.765  [10s]
+    fold 9/9 (G10): AUROC=0.650  inner_best=0.602  [10s]
+  AUROC: 0.626±0.019  F1: 0.587
+  Per-group: G2=0.70  G3=0.90  G4=0.76  G5=0.64  G6=0.76  G7=0.54  G8=0.42  G9=0.50  G10=0.83
+
+[47/112] Curious | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.621  [27s] face_pca=93 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.496  [29s] face_pca=99 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.568  [27s] face_pca=94 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.481  [26s] face_pca=99 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.464  [24s] face_pca=87 total_d=7304
+    fold 6/9 (G7): AUROC=0.083  inner_best=0.502  [27s] face_pca=98 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.469  [27s] face_pca=98 total_d=7304
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.554  [27s] face_pca=96 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.530  [28s] face_pca=100 total_d=7304
+    fold 1/9 (G2): AUROC=0.528  inner_best=0.552  [27s] face_pca=96 total_d=7304
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.518  [26s] face_pca=99 total_d=7304
+    fold 3/9 (G4): AUROC=0.691  inner_best=0.529  [26s] face_pca=90 total_d=7304
+    fold 4/9 (G5): AUROC=0.438  inner_best=0.562  [25s] face_pca=96 total_d=7304
+    fold 5/9 (G6): AUROC=0.689  inner_best=0.581  [25s] face_pca=94 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.587  [28s] face_pca=98 total_d=7304
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.574  [48s] face_pca=97 total_d=7304
+    fold 8/9 (G9): AUROC=0.542  inner_best=0.602  [28s] face_pca=97 total_d=7304
+    fold 9/9 (G10): AUROC=0.464  inner_best=0.549  [33s] face_pca=97 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.527  [27s] face_pca=98 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.512  [26s] face_pca=101 total_d=7304
+    fold 3/9 (G4): AUROC=0.704  inner_best=0.468  [34s] face_pca=93 total_d=7304
+    fold 4/9 (G5): AUROC=0.554  inner_best=0.501  [25s] face_pca=93 total_d=7304
+    fold 5/9 (G6): AUROC=0.611  inner_best=0.486  [25s] face_pca=91 total_d=7304
+    fold 6/9 (G7): AUROC=0.000  inner_best=0.581  [27s] face_pca=99 total_d=7304
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.599  [36s] face_pca=100 total_d=7304
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.571  [25s] face_pca=90 total_d=7304
+    fold 9/9 (G10): AUROC=0.450  inner_best=0.555  [33s] face_pca=99 total_d=7304
+  AUROC: 0.455±0.068  F1: 0.440
+  Per-group: G2=0.51  G3=0.62  G4=0.63  G5=0.50  G6=0.60  G7=0.19  G8=0.34  G9=0.51  G10=0.47
+
+[48/112] Curious | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.593  inner_best=0.603  [33s] face_pca=93 total_d=7304
+    fold 2/9 (G3): AUROC=0.875  inner_best=0.589  [33s] face_pca=99 total_d=7304
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.592  [33s] face_pca=94 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.696  [33s] face_pca=99 total_d=7304
+    fold 5/9 (G6): AUROC=0.574  inner_best=0.663  [31s] face_pca=87 total_d=7304
+    fold 6/9 (G7): AUROC=0.583  inner_best=0.641  [33s] face_pca=98 total_d=7304
+    fold 7/9 (G8): AUROC=0.560  inner_best=0.692  [33s] face_pca=98 total_d=7304
+    fold 8/9 (G9): AUROC=0.531  inner_best=0.679  [32s] face_pca=96 total_d=7304
+    fold 9/9 (G10): AUROC=0.688  inner_best=0.632  [33s] face_pca=100 total_d=7304
+    fold 1/9 (G2): AUROC=0.833  inner_best=0.627  [33s] face_pca=96 total_d=7304
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.618  [33s] face_pca=99 total_d=7304
+    fold 3/9 (G4): AUROC=0.654  inner_best=0.631  [32s] face_pca=90 total_d=7304
+    fold 4/9 (G5): AUROC=0.531  inner_best=0.647  [36s] face_pca=96 total_d=7304
+    fold 5/9 (G6): AUROC=0.578  inner_best=0.610  [35s] face_pca=94 total_d=7304
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.652  [35s] face_pca=98 total_d=7304
+    fold 7/9 (G8): AUROC=0.533  inner_best=0.702  [33s] face_pca=97 total_d=7304
+    fold 8/9 (G9): AUROC=0.542  inner_best=0.668  [34s] face_pca=97 total_d=7304
+    fold 9/9 (G10): AUROC=0.821  inner_best=0.578  [33s] face_pca=97 total_d=7304
+    fold 1/9 (G2): AUROC=0.875  inner_best=0.591  [35s] face_pca=98 total_d=7304
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.562  [35s] face_pca=101 total_d=7304
+    fold 3/9 (G4): AUROC=0.741  inner_best=0.530  [34s] face_pca=93 total_d=7304
+    fold 4/9 (G5): AUROC=0.607  inner_best=0.636  [33s] face_pca=93 total_d=7304
+    fold 5/9 (G6): AUROC=0.681  inner_best=0.586  [33s] face_pca=91 total_d=7304
+    fold 6/9 (G7): AUROC=0.300  inner_best=0.647  [32s] face_pca=99 total_d=7304
+    fold 7/9 (G8): AUROC=0.400  inner_best=0.649  [34s] face_pca=100 total_d=7304
+    fold 8/9 (G9): AUROC=0.375  inner_best=0.769  [34s] face_pca=90 total_d=7304
+    fold 9/9 (G10): AUROC=0.800  inner_best=0.588  [34s] face_pca=99 total_d=7304
+  AUROC: 0.592±0.027  F1: 0.579
+  Per-group: G2=0.77  G3=0.76  G4=0.72  G5=0.55  G6=0.61  G7=0.38  G8=0.50  G9=0.48  G10=0.77
+
+────────────────────────────────────────────────────────────
+State: Disengaged (n=21)
+────────────────────────────────────────────────────────────
+
+[49/112] Disengaged | prosodic (88d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.613  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.613  [0s]
+    fold 4/9 (G6): AUROC=0.286  inner_best=0.422  [0s]
+    fold 5/9 (G7): AUROC=0.250  inner_best=0.426  [0s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.484  [0s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.449  [0s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.607  [0s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.670  [1s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.617  [0s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.662  [0s]
+    fold 8/9 (G9): AUROC=0.750  inner_best=0.413  [0s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.518  [1s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.872  [1s]
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.631  [0s]
+    fold 6/9 (G7): AUROC=0.750  inner_best=0.632  [1s]
+    fold 8/9 (G9): AUROC=1.000  inner_best=0.538  [0s]
+    fold 9/9 (G10): AUROC=0.750  inner_best=0.561  [0s]
+  AUROC: 0.536±0.055  F1: 0.529
+  Per-group: G2=0.56  G3=n/a  G4=0.25  G5=n/a  G6=0.30  G7=0.50  G8=n/a  G9=0.75  G10=0.62
+
+[50/112] Disengaged | prosodic (88d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.380  [4s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.702  [4s]
+    fold 4/9 (G6): AUROC=0.378  inner_best=0.403  [4s]
+    fold 5/9 (G7): AUROC=0.250  inner_best=0.450  [4s]
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.627  [5s]
+    fold 8/9 (G10): AUROC=0.458  inner_best=0.371  [4s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.438  [4s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.628  [3s]
+    fold 5/9 (G6): AUROC=0.095  inner_best=0.521  [3s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.424  [4s]
+    fold 8/9 (G9): AUROC=0.458  inner_best=0.322  [3s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.430  [4s]
+    fold 3/9 (G4): AUROC=0.200  inner_best=0.728  [5s]
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.435  [4s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.456  [4s]
+    fold 8/9 (G9): AUROC=0.167  inner_best=0.431  [4s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.382  [4s]
+  AUROC: 0.364±0.061  F1: 0.244
+  Per-group: G2=0.89  G3=n/a  G4=0.34  G5=n/a  G6=0.37  G7=0.42  G8=n/a  G9=0.26  G10=0.48
+
+[51/112] Disengaged | transcript (768d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.738  [2s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.783  [8s]
+    fold 4/9 (G6): AUROC=0.735  inner_best=0.627  [6s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.740  [2s]
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.522  [2s]
+    fold 8/9 (G10): AUROC=0.667  inner_best=0.647  [3s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.628  [3s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.665  [2s]
+    fold 5/9 (G6): AUROC=0.476  inner_best=0.700  [2s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.710  [2s]
+    fold 8/9 (G9): AUROC=0.542  inner_best=0.636  [1s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.623  [8s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.731  [4s]
+    fold 5/9 (G6): AUROC=0.143  inner_best=0.613  [6s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.601  [9s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.482  [7s]
+    fold 9/9 (G10): AUROC=0.250  inner_best=0.597  [2s]
+  AUROC: 0.532±0.099  F1: 0.543
+  Per-group: G2=0.89  G3=n/a  G4=0.25  G5=n/a  G6=0.45  G7=0.50  G8=n/a  G9=0.57  G10=0.46
+
+[52/112] Disengaged | transcript (768d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.560  [4s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.683  [4s]
+    fold 4/9 (G6): AUROC=0.490  inner_best=0.532  [5s]
+    fold 5/9 (G7): AUROC=0.750  inner_best=0.519  [4s]
+    fold 7/9 (G9): AUROC=0.667  inner_best=0.539  [4s]
+    fold 8/9 (G10): AUROC=0.625  inner_best=0.571  [5s]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.630  [4s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.625  [4s]
+    fold 5/9 (G6): AUROC=0.524  inner_best=0.758  [3s]
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.624  [3s]
+    fold 8/9 (G9): AUROC=0.625  inner_best=0.525  [3s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.511  [4s]
+    fold 3/9 (G4): AUROC=0.200  inner_best=0.586  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.589  [4s]
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.618  [4s]
+    fold 8/9 (G9): AUROC=0.750  inner_best=0.415  [4s]
+    fold 9/9 (G10): AUROC=0.750  inner_best=0.609  [4s]
+  AUROC: 0.534±0.047  F1: 0.526
+  Per-group: G2=0.67  G3=n/a  G4=0.23  G5=n/a  G6=0.50  G7=0.67  G8=n/a  G9=0.68  G10=0.69
+
+[53/112] Disengaged | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.637  [6s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.600  [6s] face_pca=38 total_d=6400
+    fold 4/9 (G6): AUROC=0.367  inner_best=0.435  [6s] face_pca=28 total_d=6400
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.508  [6s] face_pca=39 total_d=6400
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.706  [6s] face_pca=35 total_d=6400
+    fold 8/9 (G10): AUROC=0.417  inner_best=0.576  [6s] face_pca=35 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.607  [5s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.545  [5s] face_pca=37 total_d=6400
+    fold 5/9 (G6): AUROC=0.762  inner_best=0.592  [5s] face_pca=32 total_d=6400
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.662  [5s] face_pca=39 total_d=6400
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.752  [5s] face_pca=32 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.498  [6s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.586  [6s] face_pca=36 total_d=6400
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.595  [6s] face_pca=33 total_d=6400
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.557  [6s] face_pca=38 total_d=6400
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.605  [6s] face_pca=35 total_d=6400
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.606  [6s] face_pca=37 total_d=6400
+  AUROC: 0.382±0.096  F1: 0.263
+  Per-group: G2=0.44  G3=n/a  G4=0.44  G5=n/a  G6=0.52  G7=0.67  G8=n/a  G9=0.17  G10=0.46
+
+[54/112] Disengaged | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.500  [16s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.490  [15s] face_pca=38 total_d=6400
+    fold 4/9 (G6): AUROC=0.643  inner_best=0.347  [15s] face_pca=28 total_d=6400
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.537  [15s] face_pca=39 total_d=6400
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.571  [15s] face_pca=35 total_d=6400
+    fold 8/9 (G10): AUROC=0.417  inner_best=0.592  [16s] face_pca=35 total_d=6400
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.792  [13s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.750  inner_best=0.645  [12s] face_pca=37 total_d=6400
+    fold 5/9 (G6): AUROC=0.762  inner_best=0.642  [13s] face_pca=32 total_d=6400
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.774  [12s] face_pca=39 total_d=6400
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.711  [13s] face_pca=32 total_d=6400
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.595  [15s] face_pca=38 total_d=6400
+    fold 3/9 (G4): AUROC=0.200  inner_best=0.561  [15s] face_pca=36 total_d=6400
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.506  [15s] face_pca=33 total_d=6400
+    fold 6/9 (G7): AUROC=0.750  inner_best=0.461  [15s] face_pca=38 total_d=6400
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.421  [15s] face_pca=35 total_d=6400
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.606  [15s] face_pca=37 total_d=6400
+  AUROC: 0.480±0.085  F1: 0.406
+  Per-group: G2=0.44  G3=n/a  G4=0.43  G5=n/a  G6=0.68  G7=0.92  G8=n/a  G9=0.39  G10=0.71
+
+[55/112] Disengaged | face_au (48d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.857  [0s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.670  [0s]
+    fold 4/9 (G6): AUROC=0.469  inner_best=0.825  [0s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.734  [1s]
+    fold 7/9 (G9): AUROC=0.000  inner_best=0.702  [0s]
+    fold 8/9 (G10): AUROC=0.583  inner_best=0.831  [1s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.656  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.631  [0s]
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.775  [0s]
+    fold 6/9 (G7): AUROC=0.000  inner_best=0.710  [0s]
+    fold 8/9 (G9): AUROC=0.250  inner_best=0.628  [0s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.736  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.731  [0s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.649  [0s]
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.592  [0s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.677  [0s]
+    fold 9/9 (G10): AUROC=0.250  inner_best=0.516  [1s]
+  AUROC: 0.522±0.087  F1: 0.354
+  Per-group: G2=0.44  G3=n/a  G4=0.67  G5=n/a  G6=0.44  G7=0.67  G8=n/a  G9=0.25  G10=0.42
+
+[56/112] Disengaged | face_au (48d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.457  [4s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.570  [5s]
+    fold 4/9 (G6): AUROC=0.571  inner_best=0.695  [4s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.483  [5s]
+    fold 7/9 (G9): AUROC=0.917  inner_best=0.727  [4s]
+    fold 8/9 (G10): AUROC=0.375  inner_best=0.625  [4s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.615  [3s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.591  [3s]
+    fold 5/9 (G6): AUROC=0.095  inner_best=0.683  [3s]
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.600  [3s]
+    fold 8/9 (G9): AUROC=0.917  inner_best=0.405  [3s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.539  [4s]
+    fold 3/9 (G4): AUROC=0.200  inner_best=0.472  [4s]
+    fold 5/9 (G6): AUROC=0.857  inner_best=0.685  [4s]
+    fold 6/9 (G7): AUROC=0.750  inner_best=0.559  [4s]
+    fold 8/9 (G9): AUROC=1.000  inner_best=0.503  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.656  [4s]
+  AUROC: 0.453±0.042  F1: 0.322
+  Per-group: G2=0.22  G3=n/a  G4=0.40  G5=n/a  G6=0.51  G7=0.92  G8=n/a  G9=0.94  G10=0.19
+
+[57/112] Disengaged | prosodic+transcript (856d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.735  [2s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.745  [2s]
+    fold 4/9 (G6): AUROC=0.694  inner_best=0.575  [7s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.735  [2s]
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.486  [4s]
+    fold 8/9 (G10): AUROC=0.708  inner_best=0.643  [3s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.628  [5s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.659  [2s]
+    fold 5/9 (G6): AUROC=0.381  inner_best=0.717  [2s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.695  [2s]
+    fold 8/9 (G9): AUROC=0.708  inner_best=0.545  [6s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.609  [9s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.614  [5s]
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.482  [2s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.557  [5s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.497  [8s]
+    fold 9/9 (G10): AUROC=0.250  inner_best=0.561  [3s]
+  AUROC: 0.544±0.025  F1: 0.588
+  Per-group: G2=0.89  G3=n/a  G4=0.25  G5=n/a  G6=0.50  G7=0.50  G8=n/a  G9=0.62  G10=0.48
+
+[58/112] Disengaged | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.607  [4s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.673  [4s]
+    fold 4/9 (G6): AUROC=0.408  inner_best=0.487  [5s]
+    fold 5/9 (G7): AUROC=0.750  inner_best=0.512  [5s]
+    fold 7/9 (G9): AUROC=0.333  inner_best=0.504  [5s]
+    fold 8/9 (G10): AUROC=0.625  inner_best=0.480  [5s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.500  [4s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.557  [4s]
+    fold 5/9 (G6): AUROC=0.476  inner_best=0.708  [3s]
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.600  [4s]
+    fold 8/9 (G9): AUROC=0.458  inner_best=0.450  [3s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.577  [4s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.536  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.589  [4s]
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.592  [4s]
+    fold 8/9 (G9): AUROC=0.917  inner_best=0.421  [4s]
+    fold 9/9 (G10): AUROC=0.250  inner_best=0.387  [4s]
+  AUROC: 0.488±0.060  F1: 0.504
+  Per-group: G2=0.89  G3=n/a  G4=0.08  G5=n/a  G6=0.46  G7=0.67  G8=n/a  G9=0.57  G10=0.44
+
+[59/112] Disengaged | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.637  [12s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.623  [9s] face_pca=38 total_d=7168
+    fold 4/9 (G6): AUROC=0.367  inner_best=0.435  [8s] face_pca=28 total_d=7168
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.508  [12s] face_pca=39 total_d=7168
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.706  [10s] face_pca=35 total_d=7168
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.573  [9s] face_pca=35 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.607  [7s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.545  [7s] face_pca=37 total_d=7168
+    fold 5/9 (G6): AUROC=0.762  inner_best=0.592  [9s] face_pca=32 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.662  [7s] face_pca=39 total_d=7168
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.752  [8s] face_pca=32 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.498  [9s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.614  [9s] face_pca=36 total_d=7168
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.595  [9s] face_pca=33 total_d=7168
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.557  [9s] face_pca=38 total_d=7168
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.605  [9s] face_pca=35 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.606  [14s] face_pca=37 total_d=7168
+  AUROC: 0.380±0.094  F1: 0.263
+  Per-group: G2=0.44  G3=n/a  G4=0.33  G5=n/a  G6=0.52  G7=0.67  G8=n/a  G9=0.17  G10=0.50
+
+[60/112] Disengaged | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.513  [16s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.633  [16s] face_pca=38 total_d=7168
+    fold 4/9 (G6): AUROC=0.653  inner_best=0.468  [16s] face_pca=28 total_d=7168
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.517  [17s] face_pca=39 total_d=7168
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.529  [16s] face_pca=35 total_d=7168
+    fold 8/9 (G10): AUROC=0.417  inner_best=0.529  [16s] face_pca=35 total_d=7168
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.557  [13s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.608  [12s] face_pca=37 total_d=7168
+    fold 5/9 (G6): AUROC=0.524  inner_best=0.725  [13s] face_pca=32 total_d=7168
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.619  [13s] face_pca=39 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.558  [12s] face_pca=32 total_d=7168
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.473  [15s] face_pca=38 total_d=7168
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.572  [16s] face_pca=36 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.560  [16s] face_pca=33 total_d=7168
+    fold 6/9 (G7): AUROC=0.250  inner_best=0.592  [16s] face_pca=38 total_d=7168
+    fold 8/9 (G9): AUROC=0.833  inner_best=0.415  [16s] face_pca=35 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.656  [16s] face_pca=37 total_d=7168
+  AUROC: 0.515±0.033  F1: 0.510
+  Per-group: G2=0.67  G3=n/a  G4=0.17  G5=n/a  G6=0.56  G7=0.75  G8=n/a  G9=0.72  G10=0.46
+
+[61/112] Disengaged | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.780  [9s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.785  [8s]
+    fold 4/9 (G6): AUROC=0.714  inner_best=0.721  [6s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.687  [2s]
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.612  [2s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.690  [2s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.628  [6s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.639  [4s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.650  [3s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.667  [2s]
+    fold 8/9 (G9): AUROC=0.542  inner_best=0.669  [2s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.736  [9s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.731  [4s]
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.613  [7s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.627  [9s]
+    fold 8/9 (G9): AUROC=0.833  inner_best=0.523  [8s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.606  [9s]
+  AUROC: 0.522±0.076  F1: 0.551
+  Per-group: G2=0.67  G3=n/a  G4=0.50  G5=n/a  G6=0.52  G7=0.67  G8=n/a  G9=0.74  G10=0.25
+
+[62/112] Disengaged | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.435  [4s]
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.625  [4s]
+    fold 4/9 (G6): AUROC=0.347  inner_best=0.584  [5s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.508  [5s]
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.563  [4s]
+    fold 8/9 (G10): AUROC=0.458  inner_best=0.600  [4s]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.526  [3s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.591  [3s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.750  [3s]
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.619  [4s]
+    fold 8/9 (G9): AUROC=0.458  inner_best=0.446  [4s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.482  [4s]
+    fold 3/9 (G4): AUROC=0.400  inner_best=0.508  [4s]
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.619  [4s]
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.658  [4s]
+    fold 8/9 (G9): AUROC=0.833  inner_best=0.379  [4s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.602  [4s]
+  AUROC: 0.454±0.085  F1: 0.457
+  Per-group: G2=0.44  G3=n/a  G4=0.30  G5=n/a  G6=0.50  G7=0.67  G8=n/a  G9=0.49  G10=0.23
+
+[63/112] Disengaged | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.637  [13s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.647  [9s] face_pca=38 total_d=7304
+    fold 4/9 (G6): AUROC=0.367  inner_best=0.435  [9s] face_pca=28 total_d=7304
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.508  [12s] face_pca=39 total_d=7304
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.706  [10s] face_pca=35 total_d=7304
+    fold 8/9 (G10): AUROC=0.333  inner_best=0.627  [9s] face_pca=35 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.607  [7s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.545  [7s] face_pca=37 total_d=7304
+    fold 5/9 (G6): AUROC=0.762  inner_best=0.592  [9s] face_pca=32 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.662  [8s] face_pca=39 total_d=7304
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.752  [9s] face_pca=32 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.498  [10s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.614  [9s] face_pca=36 total_d=7304
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.595  [9s] face_pca=33 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.557  [10s] face_pca=38 total_d=7304
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.605  [9s] face_pca=35 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.606  [15s] face_pca=37 total_d=7304
+  AUROC: 0.366±0.079  F1: 0.243
+  Per-group: G2=0.44  G3=n/a  G4=0.33  G5=n/a  G6=0.52  G7=0.67  G8=n/a  G9=0.17  G10=0.42
+
+[64/112] Disengaged | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.433  [17s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.587  [16s] face_pca=38 total_d=7304
+    fold 4/9 (G6): AUROC=0.633  inner_best=0.461  [16s] face_pca=28 total_d=7304
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.480  [17s] face_pca=39 total_d=7304
+    fold 7/9 (G9): AUROC=0.667  inner_best=0.541  [16s] face_pca=35 total_d=7304
+    fold 8/9 (G10): AUROC=0.417  inner_best=0.596  [16s] face_pca=35 total_d=7304
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.510  [13s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.665  [13s] face_pca=37 total_d=7304
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.767  [13s] face_pca=32 total_d=7304
+    fold 6/9 (G7): AUROC=1.000  inner_best=0.595  [13s] face_pca=39 total_d=7304
+    fold 8/9 (G9): AUROC=0.792  inner_best=0.475  [13s] face_pca=32 total_d=7304
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.436  [16s] face_pca=38 total_d=7304
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.511  [17s] face_pca=36 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.595  [16s] face_pca=33 total_d=7304
+    fold 6/9 (G7): AUROC=0.500  inner_best=0.561  [17s] face_pca=38 total_d=7304
+    fold 8/9 (G9): AUROC=0.833  inner_best=0.369  [16s] face_pca=35 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.643  [16s] face_pca=37 total_d=7304
+  AUROC: 0.493±0.019  F1: 0.441
+  Per-group: G2=0.67  G3=n/a  G4=0.17  G5=n/a  G6=0.47  G7=0.83  G8=n/a  G9=0.76  G10=0.46
+
+────────────────────────────────────────────────────────────
+State: Conflicted (n=19)
+────────────────────────────────────────────────────────────
+
+[65/112] Conflicted | prosodic (88d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.504  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.554  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.487  [0s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.612  [1s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.449  [0s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.569  [0s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.500  [0s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.673  [0s]
+    fold 2/9 (G3): AUROC=0.417  inner_best=0.786  [1s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.633  [0s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.520  [0s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.581  [1s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.677  [0s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.588  [0s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.639  [1s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.425  [1s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.540  [1s]
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.613  [0s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.639  [1s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.690  [0s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [1s]
+  AUROC: 0.425±0.051  F1: 0.433
+  Per-group: G2=0.50  G3=0.42  G4=0.61  G5=0.50  G6=0.37  G7=n/a  G8=0.50  G9=0.50  G10=0.50
+
+[66/112] Conflicted | prosodic (88d) | XGBoost
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.473  [5s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.433  [5s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.429  [5s]
+    fold 5/9 (G6): AUROC=0.286  inner_best=0.603  [4s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.390  [5s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.385  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.401  [5s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.542  [5s]
+    fold 2/9 (G3): AUROC=0.417  inner_best=0.626  [5s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.510  [5s]
+    fold 5/9 (G6): AUROC=0.321  inner_best=0.551  [4s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.408  [5s]
+    fold 8/9 (G9): AUROC=1.000  inner_best=0.450  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.481  [5s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.323  [6s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.324  [6s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.402  [5s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.363  [5s]
+    fold 5/9 (G6): AUROC=0.143  inner_best=0.632  [6s]
+    fold 6/9 (G8): AUROC=0.333  inner_best=0.417  [5s]
+    fold 7/9 (G9): AUROC=0.750  inner_best=0.375  [6s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.309  [6s]
+  AUROC: 0.342±0.062  F1: 0.238
+  Per-group: G2=0.33  G3=0.47  G4=0.39  G5=0.00  G6=0.25  G7=n/a  G8=0.28  G9=0.75  G10=0.17
+
+[67/112] Conflicted | transcript (768d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.647  [9s]
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.625  [2s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.560  [8s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.500  [3s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.686  [9s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.775  [9s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.721  [9s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.555  [2s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.576  [2s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.510  [8s]
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.688  [8s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.688  [8s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.700  [4s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.574  [2s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.639  [5s]
+    fold 2/9 (G3): AUROC=0.778  inner_best=0.555  [2s]
+    fold 3/9 (G4): AUROC=0.917  inner_best=0.525  [2s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.694  [3s]
+    fold 5/9 (G6): AUROC=0.857  inner_best=0.760  [2s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.639  [5s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [4s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.583  [3s]
+  AUROC: 0.559±0.058  F1: 0.513
+  Per-group: G2=0.72  G3=0.45  G4=0.75  G5=0.00  G6=0.67  G7=n/a  G8=0.50  G9=0.17  G10=0.67
+
+[68/112] Conflicted | transcript (768d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.563  [5s]
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.642  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.631  [5s]
+    fold 5/9 (G6): AUROC=0.726  inner_best=0.587  [5s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.655  [5s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.817  [5s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.680  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.438  [5s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.610  [5s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.481  [5s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.602  [5s]
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.529  [6s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.562  [5s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.543  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.670  [7s]
+    fold 2/9 (G3): AUROC=0.444  inner_best=0.535  [6s]
+    fold 3/9 (G4): AUROC=0.583  inner_best=0.477  [6s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.694  [6s]
+    fold 5/9 (G6): AUROC=0.714  inner_best=0.716  [5s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.552  [6s]
+    fold 7/9 (G9): AUROC=1.000  inner_best=0.391  [7s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.448  [7s]
+  AUROC: 0.539±0.063  F1: 0.474
+  Per-group: G2=1.00  G3=0.34  G4=0.50  G5=0.00  G6=0.65  G7=n/a  G8=0.50  G9=0.61  G10=1.00
+
+[69/112] Conflicted | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.626  [7s] face_pca=34 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.483  [7s] face_pca=34 total_d=6400
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.560  [7s] face_pca=33 total_d=6400
+    fold 5/9 (G6): AUROC=0.452  inner_best=0.612  [7s] face_pca=25 total_d=6400
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.475  [7s] face_pca=35 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.577  [7s] face_pca=34 total_d=6400
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.566  [7s] face_pca=36 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.511  [7s] face_pca=35 total_d=6400
+    fold 2/9 (G3): AUROC=0.167  inner_best=0.590  [7s] face_pca=31 total_d=6400
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.543  [7s] face_pca=31 total_d=6400
+    fold 5/9 (G6): AUROC=0.929  inner_best=0.602  [7s] face_pca=29 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.456  [7s] face_pca=35 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.669  [7s] face_pca=33 total_d=6400
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.516  [7s] face_pca=36 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.576  [8s] face_pca=34 total_d=6400
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.551  [8s] face_pca=32 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.535  [8s] face_pca=31 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.540  [8s] face_pca=36 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.458  [8s] face_pca=29 total_d=6400
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.576  [8s] face_pca=34 total_d=6400
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [8s] face_pca=34 total_d=6400
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [8s] face_pca=36 total_d=6400
+  AUROC: 0.459±0.026  F1: 0.486
+  Per-group: G2=0.33  G3=0.22  G4=0.25  G5=0.50  G6=0.63  G7=n/a  G8=0.67  G9=0.50  G10=0.33
+
+[70/112] Conflicted | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.664  [18s] face_pca=34 total_d=6400
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.646  [17s] face_pca=34 total_d=6400
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.573  [19s] face_pca=33 total_d=6400
+    fold 5/9 (G6): AUROC=0.690  inner_best=0.488  [18s] face_pca=25 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.571  [18s] face_pca=35 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.600  [18s] face_pca=34 total_d=6400
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.577  [18s] face_pca=36 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.566  [18s] face_pca=35 total_d=6400
+    fold 2/9 (G3): AUROC=0.167  inner_best=0.505  [18s] face_pca=31 total_d=6400
+    fold 3/9 (G4): AUROC=0.167  inner_best=0.514  [18s] face_pca=31 total_d=6400
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.594  [17s] face_pca=29 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.412  [18s] face_pca=35 total_d=6400
+    fold 8/9 (G9): AUROC=0.167  inner_best=0.404  [18s] face_pca=33 total_d=6400
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.478  [19s] face_pca=36 total_d=6400
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.545  [21s] face_pca=34 total_d=6400
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.426  [20s] face_pca=32 total_d=6400
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.404  [20s] face_pca=31 total_d=6400
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.336  [21s] face_pca=36 total_d=6400
+    fold 5/9 (G6): AUROC=0.786  inner_best=0.414  [20s] face_pca=29 total_d=6400
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.483  [21s] face_pca=34 total_d=6400
+    fold 7/9 (G9): AUROC=1.000  inner_best=0.377  [21s] face_pca=34 total_d=6400
+    fold 8/9 (G10): AUROC=0.000  inner_best=0.485  [21s] face_pca=36 total_d=6400
+  AUROC: 0.371±0.061  F1: 0.310
+  Per-group: G2=0.17  G3=0.50  G4=0.31  G5=0.00  G6=0.68  G7=n/a  G8=0.33  G9=0.56  G10=0.67
+
+[71/112] Conflicted | face_au (48d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.702  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.492  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.504  [0s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.483  [0s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.480  [0s]
+    fold 8/9 (G9): AUROC=0.250  inner_best=0.592  [0s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.460  [0s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.621  [0s]
+    fold 2/9 (G3): AUROC=0.083  inner_best=0.757  [0s]
+    fold 3/9 (G4): AUROC=0.583  inner_best=0.562  [0s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.520  [0s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.496  [0s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.677  [0s]
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.516  [0s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.653  [0s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.484  [0s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.817  [0s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.599  [0s]
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.667  [0s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.653  [0s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.690  [0s]
+    fold 8/9 (G10): AUROC=0.000  inner_best=0.608  [1s]
+  AUROC: 0.447±0.053  F1: 0.537
+  Per-group: G2=0.44  G3=0.42  G4=0.44  G5=0.00  G6=0.55  G7=n/a  G8=0.50  G9=0.42  G10=0.33
+
+[72/112] Conflicted | face_au (48d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.769  [5s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.656  [6s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.618  [5s]
+    fold 5/9 (G6): AUROC=0.619  inner_best=0.702  [5s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.616  [5s]
+    fold 8/9 (G9): AUROC=1.000  inner_best=0.517  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.697  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.434  [5s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.705  [5s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.471  [5s]
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.580  [5s]
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.382  [5s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.567  [5s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.450  [5s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.399  [6s]
+    fold 2/9 (G3): AUROC=0.444  inner_best=0.566  [6s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.492  [6s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.480  [5s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.400  [6s]
+    fold 6/9 (G8): AUROC=0.333  inner_best=0.498  [5s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.346  [5s]
+    fold 8/9 (G10): AUROC=0.000  inner_best=0.543  [7s]
+  AUROC: 0.475±0.115  F1: 0.417
+  Per-group: G2=0.89  G3=0.65  G4=0.42  G5=0.00  G6=0.59  G7=n/a  G8=0.44  G9=0.61  G10=0.33
+
+[73/112] Conflicted | prosodic+transcript (856d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.660  [10s]
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.625  [2s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.536  [8s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.500  [3s]
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.745  [10s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.762  [3s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.732  [10s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.743  [3s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.652  [2s]
+    fold 3/9 (G4): AUROC=0.583  inner_best=0.600  [2s]
+    fold 5/9 (G6): AUROC=0.714  inner_best=0.580  [2s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.735  [10s]
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.737  [3s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.685  [3s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.639  [6s]
+    fold 2/9 (G3): AUROC=0.778  inner_best=0.539  [3s]
+    fold 3/9 (G4): AUROC=0.917  inner_best=0.475  [3s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.642  [3s]
+    fold 5/9 (G6): AUROC=0.929  inner_best=0.750  [3s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.639  [6s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [4s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [5s]
+  AUROC: 0.541±0.049  F1: 0.492
+  Per-group: G2=0.72  G3=0.59  G4=0.67  G5=0.00  G6=0.71  G7=n/a  G8=0.67  G9=0.39  G10=0.83
+
+[74/112] Conflicted | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.584  [5s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.583  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.631  [5s]
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.686  [5s]
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.631  [5s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.771  [6s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.640  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.419  [5s]
+    fold 2/9 (G3): AUROC=0.458  inner_best=0.621  [5s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.448  [6s]
+    fold 5/9 (G6): AUROC=0.714  inner_best=0.682  [5s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.618  [6s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.513  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.578  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.656  [6s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.488  [6s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.471  [6s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.681  [6s]
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.686  [6s]
+    fold 6/9 (G8): AUROC=0.667  inner_best=0.569  [6s]
+    fold 7/9 (G9): AUROC=1.000  inner_best=0.439  [6s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.432  [6s]
+  AUROC: 0.489±0.078  F1: 0.466
+  Per-group: G2=1.00  G3=0.49  G4=0.50  G5=0.00  G6=0.60  G7=n/a  G8=0.72  G9=0.33  G10=0.67
+
+[75/112] Conflicted | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.634  [10s] face_pca=34 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.483  [11s] face_pca=34 total_d=7168
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.560  [12s] face_pca=33 total_d=7168
+    fold 5/9 (G6): AUROC=0.452  inner_best=0.612  [10s] face_pca=25 total_d=7168
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.475  [13s] face_pca=35 total_d=7168
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.562  [11s] face_pca=34 total_d=7168
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.566  [12s] face_pca=36 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.511  [16s] face_pca=35 total_d=7168
+    fold 2/9 (G3): AUROC=0.167  inner_best=0.586  [14s] face_pca=31 total_d=7168
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.543  [11s] face_pca=31 total_d=7168
+    fold 5/9 (G6): AUROC=0.929  inner_best=0.602  [10s] face_pca=29 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.452  [16s] face_pca=35 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.669  [10s] face_pca=33 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.516  [11s] face_pca=36 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.576  [12s] face_pca=34 total_d=7168
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.559  [16s] face_pca=32 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.535  [12s] face_pca=31 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.540  [12s] face_pca=36 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.458  [12s] face_pca=29 total_d=7168
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.576  [12s] face_pca=34 total_d=7168
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [12s] face_pca=34 total_d=7168
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [12s] face_pca=36 total_d=7168
+  AUROC: 0.450±0.028  F1: 0.482
+  Per-group: G2=0.44  G3=0.22  G4=0.25  G5=0.50  G6=0.63  G7=n/a  G8=0.67  G9=0.33  G10=0.33
+
+[76/112] Conflicted | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.580  [20s] face_pca=34 total_d=7168
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.638  [19s] face_pca=34 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.636  [19s] face_pca=33 total_d=7168
+    fold 5/9 (G6): AUROC=0.833  inner_best=0.653  [19s] face_pca=25 total_d=7168
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.702  [19s] face_pca=35 total_d=7168
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.775  [19s] face_pca=34 total_d=7168
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.706  [19s] face_pca=36 total_d=7168
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.419  [19s] face_pca=35 total_d=7168
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.605  [19s] face_pca=31 total_d=7168
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.471  [19s] face_pca=31 total_d=7168
+    fold 5/9 (G6): AUROC=0.571  inner_best=0.597  [19s] face_pca=29 total_d=7168
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.632  [20s] face_pca=35 total_d=7168
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.513  [19s] face_pca=33 total_d=7168
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.554  [20s] face_pca=36 total_d=7168
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.688  [22s] face_pca=34 total_d=7168
+    fold 2/9 (G3): AUROC=0.444  inner_best=0.539  [23s] face_pca=32 total_d=7168
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.454  [22s] face_pca=31 total_d=7168
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.684  [22s] face_pca=36 total_d=7168
+    fold 5/9 (G6): AUROC=0.714  inner_best=0.725  [22s] face_pca=29 total_d=7168
+    fold 6/9 (G8): AUROC=0.333  inner_best=0.576  [22s] face_pca=34 total_d=7168
+    fold 7/9 (G9): AUROC=0.750  inner_best=0.439  [23s] face_pca=34 total_d=7168
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.506  [23s] face_pca=36 total_d=7168
+  AUROC: 0.504±0.062  F1: 0.469
+  Per-group: G2=0.89  G3=0.45  G4=0.42  G5=0.00  G6=0.71  G7=n/a  G8=0.61  G9=0.25  G10=0.33
+
+[77/112] Conflicted | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.639  [9s]
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.588  [9s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.536  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.500  [3s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.576  [2s]
+    fold 8/9 (G9): AUROC=0.250  inner_best=0.700  [10s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.647  [10s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.570  [2s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.562  [2s]
+    fold 3/9 (G4): AUROC=0.583  inner_best=0.552  [2s]
+    fold 5/9 (G6): AUROC=0.786  inner_best=0.574  [3s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.684  [8s]
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.700  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.619  [2s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.639  [6s]
+    fold 2/9 (G3): AUROC=0.444  inner_best=0.562  [3s]
+    fold 3/9 (G4): AUROC=0.917  inner_best=0.521  [3s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.651  [3s]
+    fold 5/9 (G6): AUROC=0.857  inner_best=0.750  [2s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.639  [5s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [4s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [5s]
+  AUROC: 0.450±0.058  F1: 0.442
+  Per-group: G2=0.61  G3=0.31  G4=0.67  G5=0.00  G6=0.71  G7=n/a  G8=0.50  G9=0.25  G10=0.50
+
+[78/112] Conflicted | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.584  [5s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.592  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.631  [5s]
+    fold 5/9 (G6): AUROC=0.810  inner_best=0.756  [5s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.631  [5s]
+    fold 8/9 (G9): AUROC=0.250  inner_best=0.817  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.654  [5s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.421  [5s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.600  [5s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.486  [5s]
+    fold 5/9 (G6): AUROC=0.429  inner_best=0.659  [5s]
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.559  [5s]
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.575  [5s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.557  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.667  [7s]
+    fold 2/9 (G3): AUROC=0.444  inner_best=0.500  [6s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.429  [6s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.682  [6s]
+    fold 5/9 (G6): AUROC=0.643  inner_best=0.701  [6s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.554  [6s]
+    fold 7/9 (G9): AUROC=1.000  inner_best=0.412  [7s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.463  [6s]
+  AUROC: 0.504±0.023  F1: 0.533
+  Per-group: G2=0.56  G3=0.45  G4=0.47  G5=0.00  G6=0.63  G7=n/a  G8=0.33  G9=0.64  G10=0.33
+
+[79/112] Conflicted | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.613  [18s] face_pca=34 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.483  [11s] face_pca=34 total_d=7304
+    fold 3/9 (G4): AUROC=0.000  inner_best=0.560  [14s] face_pca=33 total_d=7304
+    fold 5/9 (G6): AUROC=0.452  inner_best=0.612  [11s] face_pca=25 total_d=7304
+    fold 7/9 (G8): AUROC=1.000  inner_best=0.475  [14s] face_pca=35 total_d=7304
+    fold 8/9 (G9): AUROC=0.250  inner_best=0.550  [11s] face_pca=34 total_d=7304
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.566  [13s] face_pca=36 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.511  [18s] face_pca=35 total_d=7304
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.586  [11s] face_pca=31 total_d=7304
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.543  [12s] face_pca=31 total_d=7304
+    fold 5/9 (G6): AUROC=0.929  inner_best=0.602  [11s] face_pca=29 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.452  [17s] face_pca=35 total_d=7304
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.669  [11s] face_pca=33 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.516  [11s] face_pca=36 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.576  [13s] face_pca=34 total_d=7304
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.559  [17s] face_pca=32 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.535  [12s] face_pca=31 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.540  [13s] face_pca=36 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.458  [12s] face_pca=29 total_d=7304
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.576  [13s] face_pca=34 total_d=7304
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.614  [13s] face_pca=34 total_d=7304
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.540  [13s] face_pca=36 total_d=7304
+  AUROC: 0.454±0.023  F1: 0.482
+  Per-group: G2=0.44  G3=0.28  G4=0.25  G5=0.50  G6=0.63  G7=n/a  G8=0.67  G9=0.42  G10=0.33
+
+[80/112] Conflicted | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.571  [19s] face_pca=34 total_d=7304
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.608  [20s] face_pca=34 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.609  [20s] face_pca=33 total_d=7304
+    fold 5/9 (G6): AUROC=0.810  inner_best=0.579  [19s] face_pca=25 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.635  [19s] face_pca=35 total_d=7304
+    fold 8/9 (G9): AUROC=0.000  inner_best=0.829  [19s] face_pca=34 total_d=7304
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.680  [19s] face_pca=36 total_d=7304
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.482  [20s] face_pca=35 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.576  [19s] face_pca=31 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.524  [19s] face_pca=31 total_d=7304
+    fold 5/9 (G6): AUROC=0.143  inner_best=0.665  [19s] face_pca=29 total_d=7304
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.625  [19s] face_pca=35 total_d=7304
+    fold 8/9 (G9): AUROC=0.167  inner_best=0.506  [19s] face_pca=33 total_d=7304
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.692  [19s] face_pca=36 total_d=7304
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.712  [22s] face_pca=34 total_d=7304
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.473  [23s] face_pca=32 total_d=7304
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.456  [22s] face_pca=31 total_d=7304
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.699  [21s] face_pca=36 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.716  [23s] face_pca=29 total_d=7304
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.562  [22s] face_pca=34 total_d=7304
+    fold 7/9 (G9): AUROC=0.750  inner_best=0.457  [22s] face_pca=34 total_d=7304
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.460  [23s] face_pca=36 total_d=7304
+  AUROC: 0.452±0.076  F1: 0.427
+  Per-group: G2=0.89  G3=0.61  G4=0.47  G5=0.00  G6=0.48  G7=n/a  G8=0.33  G9=0.31  G10=0.33
+
+────────────────────────────────────────────────────────────
+State: Surprised (n=16)
+────────────────────────────────────────────────────────────
+
+[81/112] Surprised | prosodic (88d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.830  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [0s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.750  [0s]
+    fold 5/9 (G6): AUROC=0.833  inner_best=0.656  [0s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.745  [0s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.664  [0s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.633  [1s]
+    fold 2/9 (G3): AUROC=0.167  inner_best=0.683  [0s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.762  [1s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.583  [1s]
+    fold 5/9 (G6): AUROC=0.875  inner_best=0.659  [1s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.639  [1s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.679  [1s]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.548  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.605  [0s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.667  [1s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.462  [1s]
+    fold 5/9 (G6): AUROC=0.250  inner_best=0.582  [0s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.649  [0s]
+  AUROC: 0.512±0.099  F1: 0.435
+  Per-group: G2=0.72  G3=0.33  G4=0.54  G5=0.83  G6=0.65  G7=n/a  G8=0.50  G9=n/a  G10=1.00
+
+[82/112] Surprised | prosodic (88d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.585  [4s]
+    fold 3/9 (G4): AUROC=0.167  inner_best=0.593  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.690  [4s]
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.719  [4s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.573  [4s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.464  [4s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.592  [5s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.700  [5s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.773  [5s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.652  [5s]
+    fold 5/9 (G6): AUROC=0.750  inner_best=0.712  [5s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.644  [5s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.661  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.556  [5s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.427  [4s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.528  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.392  [4s]
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.545  [4s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.519  [4s]
+  AUROC: 0.505±0.042  F1: 0.451
+  Per-group: G2=1.00  G3=0.50  G4=0.43  G5=0.67  G6=0.65  G7=n/a  G8=0.33  G9=n/a  G10=1.00
+
+[83/112] Surprised | transcript (768d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.705  [6s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.642  [2s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.740  [6s]
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.797  [2s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.727  [7s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.645  [2s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.733  [2s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.817  [6s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.800  [4s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.726  [2s]
+    fold 5/9 (G6): AUROC=0.750  inner_best=0.818  [2s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.806  [4s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.764  [2s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.635  [2s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.809  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [2s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.601  [2s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.855  [6s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.649  [3s]
+  AUROC: 0.628±0.097  F1: 0.584
+  Per-group: G2=0.56  G3=0.60  G4=0.50  G5=0.83  G6=0.61  G7=n/a  G8=0.17  G9=n/a  G10=1.00
+
+[84/112] Surprised | transcript (768d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.534  [4s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.556  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.810  [5s]
+    fold 5/9 (G6): AUROC=0.083  inner_best=0.672  [4s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.755  [5s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.645  [4s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.650  [5s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.612  [5s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.865  [5s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.738  [5s]
+    fold 5/9 (G6): AUROC=0.375  inner_best=0.758  [5s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.711  [6s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.624  [5s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.563  [4s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.845  [4s]
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.565  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.476  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.664  [4s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.552  [4s]
+  AUROC: 0.513±0.069  F1: 0.461
+  Per-group: G2=0.22  G3=0.62  G4=0.65  G5=0.67  G6=0.32  G7=n/a  G8=0.33  G9=n/a  G10=1.00
+
+[85/112] Surprised | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.511  [6s] face_pca=28 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [6s] face_pca=27 total_d=6400
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.475  [6s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.547  [6s] face_pca=25 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.545  [6s] face_pca=30 total_d=6400
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.536  [6s] face_pca=30 total_d=6400
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.550  [7s] face_pca=30 total_d=6400
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.542  [7s] face_pca=25 total_d=6400
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.654  [7s] face_pca=26 total_d=6400
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.554  [7s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.606  [7s] face_pca=26 total_d=6400
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.667  [7s] face_pca=30 total_d=6400
+    fold 8/9 (G10): AUROC=0.000  inner_best=0.594  [7s] face_pca=29 total_d=6400
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.548  [6s] face_pca=28 total_d=6400
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.655  [6s] face_pca=26 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [6s] face_pca=26 total_d=6400
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.503  [6s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.605  [5s] face_pca=26 total_d=6400
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.662  [6s] face_pca=30 total_d=6400
+  AUROC: 0.546±0.073  F1: 0.508
+  Per-group: G2=0.67  G3=0.92  G4=0.48  G5=0.83  G6=0.44  G7=n/a  G8=0.17  G9=n/a  G10=0.25
+
+[86/112] Surprised | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.631  [15s] face_pca=28 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.685  [15s] face_pca=27 total_d=6400
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.445  [14s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.000  inner_best=0.812  [15s] face_pca=25 total_d=6400
+    fold 7/9 (G8): AUROC=0.500  inner_best=0.400  [15s] face_pca=30 total_d=6400
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.573  [15s] face_pca=30 total_d=6400
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.619  [17s] face_pca=30 total_d=6400
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.500  [18s] face_pca=25 total_d=6400
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.669  [17s] face_pca=26 total_d=6400
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.589  [18s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.000  inner_best=0.780  [17s] face_pca=26 total_d=6400
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.639  [18s] face_pca=30 total_d=6400
+    fold 8/9 (G10): AUROC=0.000  inner_best=0.561  [17s] face_pca=29 total_d=6400
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.437  [15s] face_pca=28 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.368  [15s] face_pca=26 total_d=6400
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.537  [15s] face_pca=26 total_d=6400
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.531  [15s] face_pca=29 total_d=6400
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.568  [14s] face_pca=26 total_d=6400
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.630  [15s] face_pca=30 total_d=6400
+  AUROC: 0.442±0.074  F1: 0.487
+  Per-group: G2=0.44  G3=0.54  G4=0.54  G5=1.00  G6=0.21  G7=n/a  G8=0.50  G9=n/a  G10=0.00
+
+[87/112] Surprised | face_au (48d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.511  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [0s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.660  [0s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.656  [0s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.655  [0s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.582  [0s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.650  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.558  [0s]
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.815  [0s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.595  [0s]
+    fold 5/9 (G6): AUROC=0.375  inner_best=0.674  [0s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.617  [0s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.642  [0s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.722  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.605  [0s]
+    fold 3/9 (G4): AUROC=0.889  inner_best=0.731  [0s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.734  [0s]
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.909  [0s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.838  [0s]
+  AUROC: 0.478±0.106  F1: 0.530
+  Per-group: G2=0.83  G3=0.50  G4=0.65  G5=0.67  G6=0.44  G7=n/a  G8=0.00  G9=n/a  G10=0.50
+
+[88/112] Surprised | face_au (48d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.670  [4s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.617  [4s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.705  [4s]
+    fold 5/9 (G6): AUROC=0.417  inner_best=0.812  [4s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.700  [4s]
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.736  [4s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.478  [5s]
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.550  [5s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.758  [5s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.637  [5s]
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.652  [5s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.583  [5s]
+    fold 8/9 (G10): AUROC=0.500  inner_best=0.606  [5s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.766  [4s]
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.705  [4s]
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.556  [4s]
+    fold 4/9 (G5): AUROC=0.000  inner_best=0.713  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.818  [4s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.766  [4s]
+  AUROC: 0.589±0.044  F1: 0.538
+  Per-group: G2=0.89  G3=0.92  G4=0.70  G5=0.33  G6=0.51  G7=n/a  G8=0.67  G9=n/a  G10=0.25
+
+[89/112] Surprised | prosodic+transcript (856d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.716  [7s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.642  [5s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.700  [6s]
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.719  [2s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.691  [8s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.600  [4s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.689  [2s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.817  [7s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.731  [2s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.673  [2s]
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.788  [2s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.800  [4s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.739  [2s]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.587  [2s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.809  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [2s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.573  [2s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.864  [6s]
+    fold 6/9 (G8): AUROC=0.500  inner_best=0.649  [4s]
+  AUROC: 0.620±0.088  F1: 0.583
+  Per-group: G2=0.78  G3=0.65  G4=0.50  G5=0.83  G6=0.57  G7=n/a  G8=0.50  G9=n/a  G10=1.00
+
+[90/112] Surprised | prosodic+transcript (856d) | XGBoost
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.511  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.531  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.770  [5s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.672  [5s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.691  [5s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.655  [5s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.628  [5s]
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.633  [5s]
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.800  [5s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.643  [6s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.712  [6s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.667  [5s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.552  [5s]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.556  [4s]
+    fold 2/9 (G3): AUROC=0.375  inner_best=0.873  [4s]
+    fold 3/9 (G4): AUROC=0.889  inner_best=0.537  [5s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.462  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.664  [4s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.610  [4s]
+  AUROC: 0.529±0.083  F1: 0.501
+  Per-group: G2=0.33  G3=0.60  G4=0.61  G5=0.67  G6=0.44  G7=n/a  G8=0.33  G9=n/a  G10=1.00
+
+[91/112] Surprised | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.523  [8s] face_pca=28 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [8s] face_pca=27 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.475  [8s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.578  [8s] face_pca=25 total_d=7168
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.555  [8s] face_pca=30 total_d=7168
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.536  [8s] face_pca=30 total_d=7168
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.589  [10s] face_pca=30 total_d=7168
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.542  [9s] face_pca=25 total_d=7168
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.654  [12s] face_pca=26 total_d=7168
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.571  [10s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.636  [9s] face_pca=26 total_d=7168
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.683  [10s] face_pca=30 total_d=7168
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.606  [10s] face_pca=29 total_d=7168
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.548  [8s] face_pca=28 total_d=7168
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.655  [8s] face_pca=26 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [8s] face_pca=26 total_d=7168
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.503  [9s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.605  [8s] face_pca=26 total_d=7168
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.662  [10s] face_pca=30 total_d=7168
+  AUROC: 0.522±0.078  F1: 0.508
+  Per-group: G2=0.72  G3=0.92  G4=0.48  G5=0.83  G6=0.44  G7=n/a  G8=0.00  G9=n/a  G10=0.75
+
+[92/112] Surprised | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.534  [16s] face_pca=28 total_d=7168
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.642  [16s] face_pca=27 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.720  [16s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.656  [16s] face_pca=25 total_d=7168
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.736  [16s] face_pca=30 total_d=7168
+    fold 9/9 (G10): AUROC=0.000  inner_best=0.691  [16s] face_pca=30 total_d=7168
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.669  [19s] face_pca=30 total_d=7168
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.650  [20s] face_pca=25 total_d=7168
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.815  [19s] face_pca=26 total_d=7168
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.780  [20s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.625  inner_best=0.777  [19s] face_pca=26 total_d=7168
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.733  [19s] face_pca=30 total_d=7168
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.582  [19s] face_pca=29 total_d=7168
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.579  [15s] face_pca=28 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.873  [16s] face_pca=26 total_d=7168
+    fold 3/9 (G4): AUROC=0.778  inner_best=0.565  [15s] face_pca=26 total_d=7168
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.531  [16s] face_pca=29 total_d=7168
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.645  [15s] face_pca=26 total_d=7168
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.688  [15s] face_pca=30 total_d=7168
+  AUROC: 0.565±0.032  F1: 0.463
+  Per-group: G2=0.44  G3=0.67  G4=0.59  G5=0.67  G6=0.57  G7=n/a  G8=0.00  G9=n/a  G10=0.50
+
+[93/112] Surprised | face_au+transcript (816d) | LogisticRegression
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.670  [7s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [3s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.690  [7s]
+    fold 5/9 (G6): AUROC=0.583  inner_best=0.781  [2s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.673  [2s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.627  [2s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.700  [8s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.842  [6s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.808  [7s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.708  [2s]
+    fold 5/9 (G6): AUROC=0.750  inner_best=0.848  [2s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.828  [5s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.721  [2s]
+    fold 1/9 (G2): AUROC=0.333  inner_best=0.675  [2s]
+    fold 2/9 (G3): AUROC=0.625  inner_best=0.845  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [2s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.692  [7s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.882  [6s]
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.701  [7s]
+  AUROC: 0.585±0.069  F1: 0.607
+  Per-group: G2=0.67  G3=0.60  G4=0.44  G5=0.83  G6=0.61  G7=n/a  G8=0.00  G9=n/a  G10=1.00
+
+[94/112] Surprised | face_au+transcript (816d) | XGBoost
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.585  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.580  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.760  [5s]
+    fold 5/9 (G6): AUROC=0.167  inner_best=0.688  [4s]
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.741  [4s]
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.673  [5s]
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.628  [5s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.550  [5s]
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.858  [5s]
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.714  [6s]
+    fold 5/9 (G6): AUROC=0.250  inner_best=0.723  [5s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.678  [6s]
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.521  [5s]
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.571  [4s]
+    fold 2/9 (G3): AUROC=0.375  inner_best=0.827  [4s]
+    fold 3/9 (G4): AUROC=0.889  inner_best=0.537  [4s]
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.545  [4s]
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.636  [4s]
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.571  [4s]
+  AUROC: 0.517±0.107  F1: 0.488
+  Per-group: G2=0.67  G3=0.52  G4=0.65  G5=0.67  G6=0.31  G7=n/a  G8=0.67  G9=n/a  G10=1.00
+
+[95/112] Surprised | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.534  [9s] face_pca=28 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.623  [8s] face_pca=27 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.475  [9s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.594  [9s] face_pca=25 total_d=7304
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.573  [9s] face_pca=30 total_d=7304
+    fold 9/9 (G10): AUROC=0.500  inner_best=0.536  [9s] face_pca=30 total_d=7304
+    fold 1/9 (G2): AUROC=1.000  inner_best=0.594  [10s] face_pca=30 total_d=7304
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.542  [10s] face_pca=25 total_d=7304
+    fold 3/9 (G4): AUROC=0.444  inner_best=0.654  [13s] face_pca=26 total_d=7304
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.571  [10s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.659  [10s] face_pca=26 total_d=7304
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.683  [10s] face_pca=30 total_d=7304
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.630  [10s] face_pca=29 total_d=7304
+    fold 1/9 (G2): AUROC=0.500  inner_best=0.548  [8s] face_pca=28 total_d=7304
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.655  [8s] face_pca=26 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.602  [8s] face_pca=26 total_d=7304
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.503  [9s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.605  [8s] face_pca=26 total_d=7304
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.662  [10s] face_pca=30 total_d=7304
+  AUROC: 0.550±0.093  F1: 0.515
+  Per-group: G2=0.72  G3=0.92  G4=0.48  G5=0.83  G6=0.44  G7=n/a  G8=0.00  G9=n/a  G10=0.75
+
+[96/112] Surprised | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.614  [16s] face_pca=28 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.481  [16s] face_pca=27 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.795  [16s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.417  inner_best=0.578  [16s] face_pca=25 total_d=7304
+    fold 7/9 (G8): AUROC=0.000  inner_best=0.682  [17s] face_pca=30 total_d=7304
+    fold 9/9 (G10): AUROC=1.000  inner_best=0.636  [16s] face_pca=30 total_d=7304
+    fold 1/9 (G2): AUROC=0.000  inner_best=0.603  [19s] face_pca=30 total_d=7304
+    fold 2/9 (G3): AUROC=0.833  inner_best=0.642  [19s] face_pca=25 total_d=7304
+    fold 3/9 (G4): AUROC=0.556  inner_best=0.815  [19s] face_pca=26 total_d=7304
+    fold 4/9 (G5): AUROC=1.000  inner_best=0.696  [20s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.807  [19s] face_pca=26 total_d=7304
+    fold 6/9 (G8): AUROC=0.000  inner_best=0.672  [20s] face_pca=30 total_d=7304
+    fold 8/9 (G10): AUROC=1.000  inner_best=0.527  [19s] face_pca=29 total_d=7304
+    fold 1/9 (G2): AUROC=0.667  inner_best=0.532  [16s] face_pca=28 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.873  [16s] face_pca=26 total_d=7304
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.556  [16s] face_pca=26 total_d=7304
+    fold 4/9 (G5): AUROC=0.500  inner_best=0.483  [16s] face_pca=29 total_d=7304
+    fold 5/9 (G6): AUROC=0.500  inner_best=0.755  [16s] face_pca=26 total_d=7304
+    fold 6/9 (G8): AUROC=1.000  inner_best=0.604  [16s] face_pca=30 total_d=7304
+  AUROC: 0.537±0.059  F1: 0.515
+  Per-group: G2=0.44  G3=0.67  G4=0.69  G5=0.67  G6=0.47  G7=n/a  G8=0.33  G9=n/a  G10=1.00
+
+────────────────────────────────────────────────────────────
+State: Frustrated (n=16)
+────────────────────────────────────────────────────────────
+
+[97/112] Frustrated | prosodic (88d) | LogisticRegression
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.837  [0s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.725  [0s]
+    fold 4/9 (G6): AUROC=1.000  inner_best=0.590  [0s]
+    fold 5/9 (G7): AUROC=0.000  inner_best=0.762  [0s]
+    fold 7/9 (G9): AUROC=0.667  inner_best=0.562  [0s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.833  [0s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.631  [0s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.625  [0s]
+    fold 7/9 (G9): AUROC=0.583  inner_best=0.667  [0s]
+    fold 2/9 (G3): AUROC=0.417  inner_best=0.896  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.604  [0s]
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.548  [0s]
+    fold 8/9 (G9): AUROC=0.167  inner_best=0.714  [0s]
+  AUROC: 0.544±0.101  F1: 0.524
+  Per-group: G2=n/a  G3=0.36  G4=0.67  G5=n/a  G6=0.83  G7=0.00  G8=n/a  G9=0.47  G10=n/a
+
+[98/112] Frustrated | prosodic (88d) | XGBoost
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.471  [3s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.582  [3s]
+    fold 4/9 (G6): AUROC=1.000  inner_best=0.385  [3s]
+    fold 5/9 (G7): AUROC=0.000  inner_best=0.629  [3s]
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.506  [3s]
+    fold 2/9 (G3): AUROC=0.222  inner_best=0.479  [2s]
+    fold 3/9 (G4): AUROC=0.917  inner_best=0.607  [3s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.556  [2s]
+    fold 7/9 (G9): AUROC=0.083  inner_best=0.525  [2s]
+    fold 2/9 (G3): AUROC=0.542  inner_best=0.625  [2s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.604  [3s]
+    fold 5/9 (G6): AUROC=0.000  inner_best=0.637  [2s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.667  [2s]
+  AUROC: 0.458±0.056  F1: 0.475
+  Per-group: G2=n/a  G3=0.48  G4=0.92  G5=n/a  G6=0.50  G7=0.00  G8=n/a  G9=0.42  G10=n/a
+
+[99/112] Frustrated | transcript (768d) | LogisticRegression
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.644  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.462  [2s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.622  [2s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.429  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.475  [2s]
+    fold 2/9 (G3): AUROC=0.222  inner_best=0.677  [1s]
+    fold 3/9 (G4): AUROC=0.750  inner_best=0.893  [3s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.694  [3s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.463  [2s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.958  [1s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.653  [1s]
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.667  [4s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.683  [1s]
+  AUROC: 0.518±0.102  F1: 0.596
+  Per-group: G2=n/a  G3=0.41  G4=0.64  G5=n/a  G6=0.61  G7=0.50  G8=n/a  G9=0.50  G10=n/a
+
+[100/112] Frustrated | transcript (768d) | XGBoost
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.779  [3s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.440  [3s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.449  [3s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.600  [4s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.575  [3s]
+    fold 2/9 (G3): AUROC=0.556  inner_best=0.760  [3s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.869  [3s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.583  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.426  [3s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.708  [2s]
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.292  [3s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.667  [3s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.603  [2s]
+  AUROC: 0.473±0.046  F1: 0.403
+  Per-group: G2=n/a  G3=0.52  G4=0.56  G5=n/a  G6=0.33  G7=1.00  G8=n/a  G9=0.44  G10=n/a
+
+[101/112] Frustrated | face_emb (6400d) | LogisticRegression [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [4s] face_pca=28 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.527  [4s] face_pca=27 total_d=6400
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.744  [4s] face_pca=26 total_d=6400
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.495  [5s] face_pca=29 total_d=6400
+    fold 7/9 (G9): AUROC=0.000  inner_best=0.650  [5s] face_pca=25 total_d=6400
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [3s] face_pca=26 total_d=6400
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.548  [3s] face_pca=25 total_d=6400
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.625  [3s] face_pca=27 total_d=6400
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.481  [3s] face_pca=24 total_d=6400
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.594  [3s] face_pca=25 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.604  [3s] face_pca=27 total_d=6400
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.583  [3s] face_pca=28 total_d=6400
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.857  [3s] face_pca=25 total_d=6400
+  AUROC: 0.346±0.096  F1: 0.425
+  Per-group: G2=n/a  G3=0.39  G4=0.44  G5=n/a  G6=0.61  G7=0.50  G8=n/a  G9=0.28  G10=n/a
+
+[102/112] Frustrated | face_emb (6400d) | XGBoost [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.596  [12s] face_pca=28 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.412  [12s] face_pca=27 total_d=6400
+    fold 4/9 (G6): AUROC=0.778  inner_best=0.795  [12s] face_pca=26 total_d=6400
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.438  [12s] face_pca=29 total_d=6400
+    fold 7/9 (G9): AUROC=0.000  inner_best=0.644  [12s] face_pca=25 total_d=6400
+    fold 2/9 (G3): AUROC=0.000  inner_best=0.583  [9s] face_pca=26 total_d=6400
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.375  [9s] face_pca=25 total_d=6400
+    fold 4/9 (G6): AUROC=0.667  inner_best=0.620  [8s] face_pca=27 total_d=6400
+    fold 7/9 (G9): AUROC=0.250  inner_best=0.716  [8s] face_pca=24 total_d=6400
+    fold 2/9 (G3): AUROC=0.917  inner_best=0.604  [9s] face_pca=25 total_d=6400
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.361  [9s] face_pca=27 total_d=6400
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.405  [9s] face_pca=28 total_d=6400
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.794  [8s] face_pca=25 total_d=6400
+  AUROC: 0.452±0.073  F1: 0.340
+  Per-group: G2=n/a  G3=0.42  G4=0.44  G5=n/a  G6=0.59  G7=0.50  G8=n/a  G9=0.25  G10=n/a
+
+[103/112] Frustrated | face_au (48d) | LogisticRegression
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.721  [0s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.692  [0s]
+    fold 4/9 (G6): AUROC=0.556  inner_best=0.628  [0s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.705  [0s]
+    fold 7/9 (G9): AUROC=1.000  inner_best=0.625  [0s]
+    fold 2/9 (G3): AUROC=0.222  inner_best=0.604  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.589  [0s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.519  [0s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.463  [0s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.594  [0s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.681  [0s]
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.583  [0s]
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.476  [0s]
+  AUROC: 0.549±0.119  F1: 0.688
+  Per-group: G2=n/a  G3=0.46  G4=0.56  G5=n/a  G6=0.63  G7=1.00  G8=n/a  G9=0.72  G10=n/a
+
+[104/112] Frustrated | face_au (48d) | XGBoost
+    fold 2/9 (G3): AUROC=1.000  inner_best=0.712  [3s]
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.824  [3s]
+    fold 4/9 (G6): AUROC=0.556  inner_best=0.821  [3s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.867  [3s]
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.863  [3s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.432  [3s]
+    fold 3/9 (G4): AUROC=0.250  inner_best=0.440  [3s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.481  [2s]
+    fold 7/9 (G9): AUROC=0.667  inner_best=0.500  [2s]
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.729  [3s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.486  [2s]
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.726  [2s]
+    fold 8/9 (G9): AUROC=0.167  inner_best=0.690  [2s]
+  AUROC: 0.550±0.162  F1: 0.506
+  Per-group: G2=n/a  G3=0.69  G4=0.58  G5=n/a  G6=0.57  G7=1.00  G8=n/a  G9=0.56  G10=n/a
+
+[105/112] Frustrated | prosodic+transcript (856d) | LogisticRegression
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.731  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.462  [2s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.622  [3s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.429  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.475  [2s]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.635  [1s]
+    fold 3/9 (G4): AUROC=0.750  inner_best=0.881  [3s]
+    fold 4/9 (G6): AUROC=0.167  inner_best=0.694  [4s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.463  [2s]
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.979  [1s]
+    fold 3/9 (G4): AUROC=0.833  inner_best=0.611  [1s]
+    fold 5/9 (G6): AUROC=0.333  inner_best=0.655  [4s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.825  [1s]
+  AUROC: 0.527±0.032  F1: 0.554
+  Per-group: G2=n/a  G3=0.39  G4=0.69  G5=n/a  G6=0.33  G7=0.50  G8=n/a  G9=0.50  G10=n/a
+
+[106/112] Frustrated | prosodic+transcript (856d) | XGBoost
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.635  [3s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.418  [3s]
+    fold 4/9 (G6): AUROC=0.222  inner_best=0.519  [3s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.543  [4s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.613  [3s]
+    fold 2/9 (G3): AUROC=0.556  inner_best=0.771  [3s]
+    fold 3/9 (G4): AUROC=0.417  inner_best=0.833  [2s]
+    fold 4/9 (G6): AUROC=0.167  inner_best=0.593  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.426  [3s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.667  [2s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.486  [3s]
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.667  [3s]
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.603  [2s]
+  AUROC: 0.484±0.020  F1: 0.396
+  Per-group: G2=n/a  G3=0.60  G4=0.58  G5=n/a  G6=0.35  G7=0.50  G8=n/a  G9=0.50  G10=n/a
+
+[107/112] Frustrated | face_emb+transcript (7168d) | LogisticRegression [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [7s] face_pca=28 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.527  [6s] face_pca=27 total_d=7168
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.744  [7s] face_pca=26 total_d=7168
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.495  [6s] face_pca=29 total_d=7168
+    fold 7/9 (G9): AUROC=0.000  inner_best=0.650  [7s] face_pca=25 total_d=7168
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [5s] face_pca=26 total_d=7168
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.548  [5s] face_pca=25 total_d=7168
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.625  [5s] face_pca=27 total_d=7168
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.481  [6s] face_pca=24 total_d=7168
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.594  [5s] face_pca=25 total_d=7168
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.604  [5s] face_pca=27 total_d=7168
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.583  [6s] face_pca=28 total_d=7168
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.857  [5s] face_pca=25 total_d=7168
+  AUROC: 0.346±0.096  F1: 0.425
+  Per-group: G2=n/a  G3=0.39  G4=0.44  G5=n/a  G6=0.61  G7=0.50  G8=n/a  G9=0.28  G10=n/a
+
+[108/112] Frustrated | face_emb+transcript (7168d) | XGBoost [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.740  [13s] face_pca=28 total_d=7168
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.418  [13s] face_pca=27 total_d=7168
+    fold 4/9 (G6): AUROC=0.444  inner_best=0.538  [12s] face_pca=26 total_d=7168
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.571  [12s] face_pca=29 total_d=7168
+    fold 7/9 (G9): AUROC=0.167  inner_best=0.650  [13s] face_pca=25 total_d=7168
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.760  [10s] face_pca=26 total_d=7168
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.833  [10s] face_pca=25 total_d=7168
+    fold 4/9 (G6): AUROC=0.167  inner_best=0.583  [9s] face_pca=27 total_d=7168
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.426  [9s] face_pca=24 total_d=7168
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.479  [9s] face_pca=25 total_d=7168
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.403  [10s] face_pca=27 total_d=7168
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.619  [10s] face_pca=28 total_d=7168
+    fold 8/9 (G9): AUROC=0.500  inner_best=0.603  [9s] face_pca=25 total_d=7168
+  AUROC: 0.576±0.006  F1: 0.368
+  Per-group: G2=n/a  G3=0.67  G4=0.78  G5=n/a  G6=0.43  G7=1.00  G8=n/a  G9=0.39  G10=n/a
+
+[109/112] Frustrated | face_au+transcript (816d) | LogisticRegression
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.644  [5s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.462  [2s]
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.622  [2s]
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.429  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.475  [2s]
+    fold 2/9 (G3): AUROC=0.556  inner_best=0.677  [1s]
+    fold 3/9 (G4): AUROC=0.750  inner_best=0.869  [3s]
+    fold 4/9 (G6): AUROC=0.167  inner_best=0.694  [3s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.463  [2s]
+    fold 2/9 (G3): AUROC=0.583  inner_best=0.875  [1s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.653  [1s]
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.690  [4s]
+    fold 8/9 (G9): AUROC=0.667  inner_best=0.603  [1s]
+  AUROC: 0.530±0.119  F1: 0.607
+  Per-group: G2=n/a  G3=0.49  G4=0.64  G5=n/a  G6=0.56  G7=0.50  G8=n/a  G9=0.56  G10=n/a
+
+[110/112] Frustrated | face_au+transcript (816d) | XGBoost
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.740  [3s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.341  [3s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.609  [4s]
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.610  [3s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.562  [3s]
+    fold 2/9 (G3): AUROC=0.556  inner_best=0.760  [3s]
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.833  [3s]
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.583  [2s]
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.426  [3s]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.708  [2s]
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.271  [3s]
+    fold 5/9 (G6): AUROC=0.000  inner_best=0.667  [3s]
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.619  [2s]
+  AUROC: 0.498±0.041  F1: 0.401
+  Per-group: G2=n/a  G3=0.63  G4=0.61  G5=n/a  G6=0.22  G7=1.00  G8=n/a  G9=0.44  G10=n/a
+
+[111/112] Frustrated | all_4way (7304d) | LogisticRegression [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [8s] face_pca=28 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.527  [7s] face_pca=27 total_d=7304
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.744  [7s] face_pca=26 total_d=7304
+    fold 5/9 (G7): AUROC=0.500  inner_best=0.495  [7s] face_pca=29 total_d=7304
+    fold 7/9 (G9): AUROC=0.000  inner_best=0.650  [8s] face_pca=25 total_d=7304
+    fold 2/9 (G3): AUROC=0.333  inner_best=0.500  [5s] face_pca=26 total_d=7304
+    fold 3/9 (G4): AUROC=0.333  inner_best=0.548  [5s] face_pca=25 total_d=7304
+    fold 4/9 (G6): AUROC=0.500  inner_best=0.625  [5s] face_pca=27 total_d=7304
+    fold 7/9 (G9): AUROC=0.500  inner_best=0.481  [6s] face_pca=24 total_d=7304
+    fold 2/9 (G3): AUROC=0.500  inner_best=0.594  [5s] face_pca=25 total_d=7304
+    fold 3/9 (G4): AUROC=0.500  inner_best=0.604  [5s] face_pca=27 total_d=7304
+    fold 5/9 (G6): AUROC=1.000  inner_best=0.583  [6s] face_pca=28 total_d=7304
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.857  [5s] face_pca=25 total_d=7304
+  AUROC: 0.346±0.096  F1: 0.425
+  Per-group: G2=n/a  G3=0.39  G4=0.44  G5=n/a  G6=0.61  G7=0.50  G8=n/a  G9=0.28  G10=n/a
+
+[112/112] Frustrated | all_4way (7304d) | XGBoost [face_emb PCA→128d]
+    fold 2/9 (G3): AUROC=0.667  inner_best=0.654  [13s] face_pca=28 total_d=7304
+    fold 3/9 (G4): AUROC=0.667  inner_best=0.396  [14s] face_pca=27 total_d=7304
+    fold 4/9 (G6): AUROC=0.333  inner_best=0.423  [13s] face_pca=26 total_d=7304
+    fold 5/9 (G7): AUROC=1.000  inner_best=0.514  [13s] face_pca=29 total_d=7304
+    fold 7/9 (G9): AUROC=0.667  inner_best=0.625  [13s] face_pca=25 total_d=7304
+    fold 2/9 (G3): AUROC=0.556  inner_best=0.760  [9s] face_pca=26 total_d=7304
+    fold 3/9 (G4): AUROC=0.750  inner_best=0.857  [10s] face_pca=25 total_d=7304
+    fold 4/9 (G6): AUROC=0.167  inner_best=0.583  [9s] face_pca=27 total_d=7304
+    fold 7/9 (G9): AUROC=0.833  inner_best=0.444  [9s] face_pca=24 total_d=7304
+    fold 2/9 (G3): AUROC=0.750  inner_best=0.646  [9s] face_pca=25 total_d=7304
+    fold 3/9 (G4): AUROC=1.000  inner_best=0.403  [10s] face_pca=27 total_d=7304
+    fold 5/9 (G6): AUROC=0.667  inner_best=0.726  [10s] face_pca=28 total_d=7304
+    fold 8/9 (G9): AUROC=0.333  inner_best=0.667  [10s] face_pca=25 total_d=7304
+  AUROC: 0.561±0.039  F1: 0.519
+  Per-group: G2=n/a  G3=0.66  G4=0.81  G5=n/a  G6=0.39  G7=1.00  G8=n/a  G9=0.61  G10=n/a
+
+Results saved to: /home/videep/research/affect-prediction/data/results_multimodal/multimodal_optuna_30s_nested_gpu_ablation_results.csv
+
+======================================================================
+SUMMARY (nested-CV AUROC)
+======================================================================
+model                           LogisticRegression  XGBoost
+state      modality                                        
+Conflicted all_4way                          0.454    0.452
+           face_au                           0.447    0.475
+           face_au+transcript                0.450    0.504
+           face_emb                          0.459    0.371
+           face_emb+transcript               0.450    0.504
+           prosodic                          0.425    0.342
+           prosodic+transcript               0.541    0.489
+           transcript                        0.559    0.539
+Confused   all_4way                          0.435    0.491
+           face_au                           0.483    0.533
+           face_au+transcript                0.494    0.508
+           face_emb                          0.440    0.541
+           face_emb+transcript               0.419    0.505
+           prosodic                          0.495    0.500
+           prosodic+transcript               0.446    0.500
+           transcript                        0.463    0.523
+Curious    all_4way                          0.455    0.592
+           face_au                           0.492    0.526
+           face_au+transcript                0.557    0.626
+           face_emb                          0.416    0.484
+           face_emb+transcript               0.436    0.564
+           prosodic                          0.582    0.610
+           prosodic+transcript               0.596    0.615
+           transcript                        0.597    0.585
+Disengaged all_4way                          0.366    0.493
+           face_au                           0.522    0.453
+           face_au+transcript                0.522    0.454
+           face_emb                          0.382    0.480
+           face_emb+transcript               0.380    0.515
+           prosodic                          0.536    0.364
+           prosodic+transcript               0.544    0.488
+           transcript                        0.532    0.534
+Frustrated all_4way                          0.346    0.561
+           face_au                           0.549    0.550
+           face_au+transcript                0.530    0.498
+           face_emb                          0.346    0.452
+           face_emb+transcript               0.346    0.576
+           prosodic                          0.544    0.458
+           prosodic+transcript               0.527    0.484
+           transcript                        0.518    0.473
+Optimistic all_4way                          0.492    0.435
+           face_au                           0.438    0.424
+           face_au+transcript                0.462    0.457
+           face_emb                          0.486    0.482
+           face_emb+transcript               0.499    0.450
+           prosodic                          0.423    0.425
+           prosodic+transcript               0.410    0.448
+           transcript                        0.464    0.460
+Surprised  all_4way                          0.550    0.537
+           face_au                           0.478    0.589
+           face_au+transcript                0.585    0.517
+           face_emb                          0.546    0.442
+           face_emb+transcript               0.522    0.565
+           prosodic                          0.512    0.505
+           prosodic+transcript               0.620    0.529
+           transcript                        0.628    0.513
+
+======================================================================
+BEST CONFIGURATION PER STATE
+======================================================================
+
+Conflicted:
+  transcript | LogisticRegression
+  AUROC: 0.559 ± 0.058, F1: 0.513
+  Most-frequent params: [["{\"lr_C\": 0.03148911647956861, \"lr_penalty\": \"l1\"}", 4], ["{\"lr_C\": 7.443070276210444, \"lr_penalty\": \"l2\"}", 2], ["{\"lr_C\": 8.165528450509141, \"lr_penalty\": \"l1\"}", 2]]
+
+Confused:
+  face_emb | XGBoost
+  AUROC: 0.541 ± 0.041, F1: 0.510
+  Most-frequent params: [["{\"xgb_cs\": 0.9849549260809971, \"xgb_depth\": 5, \"xgb_lambda\": 0.04335281794951567, \"xgb_lr\": 0.17781056670396786, \"xgb_mcw\": 5, \"xgb_n_est\": 300, \"xgb_sub\": 0.7061753482887407}", 5], ["{\"xgb_cs\": 0.5780093202212182, \"xgb_depth\": 6, \"xgb_lambda\": 0.014936568554617643, \"xgb_lr\": 0.18559745019538265, \"xgb_mcw\": 1, \"xgb_n_est\": 150, \"xgb_sub\": 0.8795975452591109}", 4], ["{\"xgb_cs\": 0.8206751650095672, \"xgb_depth\": 4, \"xgb_lambda\": 2.348864057024973, \"xgb_lr\": 0.05119452233066192, \"xgb_mcw\": 2, \"xgb_n_est\": 150, \"xgb_sub\": 0.7653388355638052}", 2]]
+
+Curious:
+  face_au+transcript | XGBoost
+  AUROC: 0.626 ± 0.019, F1: 0.587
+  Most-frequent params: [["{\"xgb_cs\": 0.9849549260809971, \"xgb_depth\": 5, \"xgb_lambda\": 0.04335281794951567, \"xgb_lr\": 0.17781056670396786, \"xgb_mcw\": 5, \"xgb_n_est\": 300, \"xgb_sub\": 0.7061753482887407}", 4], ["{\"xgb_cs\": 0.5072704375811822, \"xgb_depth\": 3, \"xgb_lambda\": 1.552746952753857, \"xgb_lr\": 0.28406421008370114, \"xgb_mcw\": 5, \"xgb_n_est\": 250, \"xgb_sub\": 0.7748875992523568}", 3], ["{\"xgb_cs\": 0.5325257964926398, \"xgb_depth\": 3, \"xgb_lambda\": 7.886714129990489, \"xgb_lr\": 0.14850182486245414, \"xgb_mcw\": 5, \"xgb_n_est\": 200, \"xgb_sub\": 0.7511572371061874}", 2]]
+
+Disengaged:
+  prosodic+transcript | LogisticRegression
+  AUROC: 0.544 ± 0.025, F1: 0.588
+  Most-frequent params: [["{\"lr_C\": 0.11400863701127326, \"lr_penalty\": \"l1\"}", 3], ["{\"lr_C\": 7.443070276210444, \"lr_penalty\": \"l2\"}", 2], ["{\"lr_C\": 0.5946673389763795, \"lr_penalty\": \"l2\"}", 1]]
+
+Frustrated:
+  face_emb+transcript | XGBoost
+  AUROC: 0.576 ± 0.006, F1: 0.368
+  Most-frequent params: [["{\"xgb_cs\": 0.7159725093210578, \"xgb_depth\": 3, \"xgb_lambda\": 0.6847920095574779, \"xgb_lr\": 0.0862415366405448, \"xgb_mcw\": 2, \"xgb_n_est\": 100, \"xgb_sub\": 0.8574269294896714}", 4], ["{\"xgb_cs\": 0.8925879806965068, \"xgb_depth\": 4, \"xgb_lambda\": 0.34890188454913873, \"xgb_lr\": 0.09639509391403422, \"xgb_mcw\": 1, \"xgb_n_est\": 100, \"xgb_sub\": 0.8368209952651108}", 2], ["{\"xgb_cs\": 0.6943386448447411, \"xgb_depth\": 3, \"xgb_lambda\": 3.063462210622083, \"xgb_lr\": 0.054220519675739355, \"xgb_mcw\": 2, \"xgb_n_est\": 100, \"xgb_sub\": 0.7975990992289793}", 1]]
+
+Optimistic:
+  face_emb+transcript | LogisticRegression
+  AUROC: 0.499 ± 0.028, F1: 0.396
+  Most-frequent params: [["{\"lr_C\": 0.0017073967431528124, \"lr_penalty\": \"l1\"}", 10], ["{\"lr_C\": 7.553503645583189, \"lr_penalty\": \"l1\"}", 3], ["{\"lr_C\": 0.001208149945797898, \"lr_penalty\": \"l1\"}", 3]]
+
+Surprised:
+  transcript | LogisticRegression
+  AUROC: 0.628 ± 0.097, F1: 0.584
+  Most-frequent params: [["{\"lr_C\": 7.443070276210444, \"lr_penalty\": \"l2\"}", 3], ["{\"lr_C\": 0.24810409748678125, \"lr_penalty\": \"l1\"}", 3], ["{\"lr_C\": 8.165528450509141, \"lr_penalty\": \"l1\"}", 2]]
